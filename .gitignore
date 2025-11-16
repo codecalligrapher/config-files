@@ -1,0 +1,16 @@
+abrt/
+awesome/
+dconf/
+evolution/
+gnome-initial-setup-done
+gnome-session/
+goa-1.0/
+.gsd-keyboard.settings-ported
+gtk-3.0/
+ibus/
+nautilus/
+org.gnome.Ptyxis/
+pulse/
+user-dirs.dirs
+user-dirs.locale
+
