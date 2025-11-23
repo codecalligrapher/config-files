@@ -1,3 +1,6 @@
+[terminal]
+shell = "/bin/zsh"
+
 [window]
 padding = { x = 3, y = 3}
 decorations = "None"
