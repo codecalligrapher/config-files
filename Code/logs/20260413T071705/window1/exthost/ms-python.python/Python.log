@@ -1,0 +1,21 @@
+2026-04-13 07:17:07.983 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-04-13 07:17:08.318 [info] [test-by-project] Activating project-based testing mode
+2026-04-13 07:17:08.318 [info] [test-by-project] Discovering projects for workspace: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:08.318 [info] Native locator: Refresh started
+2026-04-13 07:17:08.318 [info] [test-by-project] Found 1 total Python projects from API
+2026-04-13 07:17:08.318 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-04-13 07:17:08.318 [info] [test-by-project] Creating adapter for: f1-finishing-position at file:///home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:08.327 [info] Native locator: Refresh started
+2026-04-13 07:17:08.351 [info] > conda info --json
+2026-04-13 07:17:08.363 [info] > /usr/share/anaconda/bin/conda info --json
+2026-04-13 07:17:09.131 [info] > pyenv which python
+2026-04-13 07:17:09.131 [info] cwd: .
+2026-04-13 07:17:09.560 [info] Active interpreter [/home/aadi/projects/f1-finishing-position]:  /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.561 [info] [test-by-project] Registered 1 project(s) for /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.563 [info] [test-by-project] Activated 1 project(s) for /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.564 [info] [test-by-project] Subscribed to Python project changes
+2026-04-13 07:17:09.667 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-13 07:17:09.667 [info] shell: bash
+2026-04-13 07:17:09.672 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-13 07:17:09.672 [info] shell: bash
+2026-04-13 07:17:09.682 [info] Native locator: Refresh finished in 1363 ms

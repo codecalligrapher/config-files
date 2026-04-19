@@ -1,0 +1,39 @@
+{
+  "environment": {
+    "executable": "/home/aadi/projects/bots/env/bin/python",
+    "prefix": "/home/aadi/projects/bots/env",
+    "version": "3.13.12.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/aadi/projects/bots/env/bin/python",
+      "/home/aadi/projects/bots/env/bin/python3",
+      "/home/aadi/projects/bots/env/bin/python3.13"
+    ]
+  },
+  "symlinks": [
+    [
+      "/home/aadi/projects/bots/env/bin/python",
+      {
+        "secs_since_epoch": 1770163200,
+        "nanos_since_epoch": 0
+      },
+      null
+    ],
+    [
+      "/home/aadi/projects/bots/env/bin/python3",
+      {
+        "secs_since_epoch": 1770163200,
+        "nanos_since_epoch": 0
+      },
+      null
+    ],
+    [
+      "/home/aadi/projects/bots/env/bin/python3.13",
+      {
+        "secs_since_epoch": 1770163200,
+        "nanos_since_epoch": 0
+      },
+      null
+    ]
+  ]
+}

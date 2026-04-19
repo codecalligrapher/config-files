@@ -1,0 +1,111 @@
+2026-04-13 07:17:07.443 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-13 07:17:07.741 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-13 07:17:07.741 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-13 07:17:07.741 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-13 07:17:07.774 [info] Logged in as codecalligrapher
+2026-04-13 07:17:07.777 [info] Using the Electron fetcher.
+2026-04-13 07:17:09.116 [info] Got Copilot token for codecalligrapher
+2026-04-13 07:17:09.116 [info] Copilot Chat: 0.38.2, VS Code: 1.110.0
+2026-04-13 07:17:09.262 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-13 07:17:09.594 [info] ConversationFeature: Copilot token already available
+2026-04-13 07:17:09.594 [info] ConversationFeature: Activating contributions
+2026-04-13 07:17:09.594 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-13 07:17:09.603 [info] Registering default platform agent...
+2026-04-13 07:17:09.604 [info] [ChatDebugLogProvider] Registering chat debug log provider
+2026-04-13 07:17:09.605 [info] activationBlocker from 'conversationFeature' took for 35ms
+2026-04-13 07:17:09.608 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-13 07:17:09.623 [info] activationBlocker from 'languageModelAccess' took for 51ms
+2026-04-13 07:17:09.800 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-04-13 07:17:10.051 [info] Fetched model metadata in 466ms af232486-33a2-417e-963a-7392ef64589e
+2026-04-13 07:17:10.063 [info] Latest entry: ccreq:latest.copilotmd
+2026-04-13 07:17:10.063 [info] ccreq:eafa29e3.copilotmd | markdown
+2026-04-13 07:17:10.069 [info] [CopilotCLI] MCP server started. Lock file: /home/aadi/.copilot/ide/3bb43828-18a5-427c-a32e-bd3d162056d7.lock
+2026-04-13 07:17:10.069 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-H02cDg/mcp.sock#%2Fmcp
+2026-04-13 07:17:10.668 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-13 07:17:10.669 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-13 07:17:10.669 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-13 07:18:40.019 [info] [fetchCompletions] Request 894c1b4d-ffe1-4f28-9fcc-d898223f74b1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 269.93277900000976ms
+2026-04-13 07:18:40.087 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-13 07:18:40.096 [info] ccreq:361cc5c7.copilotmd | markdown
+2026-04-13 07:18:40.239 [info] [fetchCompletions] Request 12d08ecd-22f3-4b6a-825a-94f9572f05b3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 241.19054499999038ms
+2026-04-13 07:18:40.314 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-13 07:18:40.526 [info] [fetchCompletions] Request 48088a1c-75f7-4eb8-8a71-05feba39b226 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 217.63067899999442ms
+2026-04-13 07:18:40.528 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-13 07:18:40.833 [info] [fetchCompletions] Request 64a7501a-88fd-4281-bf61-72f976119226 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 233.16134799999418ms
+2026-04-13 07:18:41.924 [info] [fetchCompletions] Request d0186496-e524-4871-9248-de7d8ef657e4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 286.47048099999665ms
+2026-04-13 07:18:41.937 [error] [AsyncCompletionManager] [d0186496-e524-4871-9248-de7d8ef657e4] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.<anonymous> (node:internal/streams/end-of-stream:61:21)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:165:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:166:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-04-13 07:18:42.528 [info] [fetchCompletions] Request 312a2bf9-7a2b-4501-9fa6-d5a2f3a8edd6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 585.8622820000019ms
+2026-04-13 07:18:42.597 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-13 07:18:42.599 [info] ccreq:4e174eab.copilotmd | markdown
+2026-04-13 07:18:56.255 [info] [fetchCompletions] Request 7e53b176-e55f-47ed-937a-25227eaeb148 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 296.6084220000048ms
+2026-04-13 07:18:56.369 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-13 07:18:56.374 [info] ccreq:45669022.copilotmd | markdown
+2026-04-13 07:18:56.548 [info] [fetchCompletions] Request 323a944e-2afc-4a2f-8d42-78f5d636a980 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 371.1601260000025ms
+2026-04-13 07:18:56.796 [error] [AsyncCompletionManager] [323a944e-2afc-4a2f-8d42-78f5d636a980] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.<anonymous> (node:internal/streams/end-of-stream:61:21)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:165:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:166:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-04-13 07:18:57.211 [info] [fetchCompletions] Request be1496e6-18b5-4359-a458-8bdbadfe5d1e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 412.13926399999764ms
+2026-04-13 07:18:57.915 [info] [fetchCompletions] Request 67a6399d-2921-41a6-a38f-951f8c6acff6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 244.871564999994ms
+2026-04-13 07:18:57.986 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-13 07:18:57.989 [info] ccreq:791ed52c.copilotmd | markdown
+2026-04-13 07:19:28.705 [info] ccreq:60580761.copilotmd | markdown
+2026-04-13 07:19:29.043 [info] ccreq:a0885b43.copilotmd | markdown
+2026-04-13 07:19:29.391 [info] ccreq:c1f2ca23.copilotmd | markdown
+2026-04-13 07:19:29.453 [info] message 0 returned. finish reason: [stop]
+2026-04-13 07:19:29.454 [info] request done: requestId: [5bc6be17-893c-41e6-b34f-d789706ad487] model deployment ID: []
+2026-04-13 07:19:29.456 [info] ccreq:6b15d64a.copilotmd | success | nes-callisto-003 | 647ms | [XtabProvider]
+2026-04-13 07:19:29.459 [info] ccreq:f531ccf2.copilotmd | markdown
+2026-04-13 07:19:30.142 [info] message 0 returned. finish reason: [stop]
+2026-04-13 07:19:30.142 [info] request done: requestId: [e9db2e69-da94-40b9-bb20-bab29ed7447a] model deployment ID: []
+2026-04-13 07:19:30.145 [info] ccreq:dd81d361.copilotmd | success | nes-callisto-003 | 585ms | [XtabProvider]
+2026-04-13 07:19:30.641 [info] ccreq:4c2152fd.copilotmd | markdown
+2026-04-13 07:19:31.276 [info] ccreq:25087cae.copilotmd | markdown
+2026-04-13 07:19:31.405 [info] ccreq:9900a787.copilotmd | markdown
+2026-04-13 07:19:32.001 [info] message 0 returned. finish reason: [stop]
+2026-04-13 07:19:32.002 [info] request done: requestId: [07efc36e-65c6-40c9-b9a9-87faa50a260e] model deployment ID: []
+2026-04-13 07:19:32.003 [info] ccreq:1bb1e2c8.copilotmd | success | nes-callisto-003 | 623ms | [XtabProvider]
+2026-04-13 07:19:32.005 [info] ccreq:5c4ba056.copilotmd | markdown
+2026-04-13 07:19:32.005 [info] ccreq:8088521b.copilotmd | markdown
+2026-04-13 07:19:32.520 [info] ccreq:f4c54d6a.copilotmd | markdown
+2026-04-13 07:19:33.152 [info] message 0 returned. finish reason: [stop]
+2026-04-13 07:19:33.154 [info] request done: requestId: [3003a892-625a-4cac-9c9f-829745fcc707] model deployment ID: []
+2026-04-13 07:19:33.155 [info] ccreq:46d729c4.copilotmd | success | nes-callisto-003 | 1050ms | [XtabProvider]
+2026-04-13 07:19:34.503 [info] ccreq:8878ac25.copilotmd | markdown
+2026-04-13 07:19:35.183 [info] message 0 returned. finish reason: [stop]
+2026-04-13 07:19:35.183 [info] request done: requestId: [189008c5-f9f3-4dad-a8b0-13eac97d4c2f] model deployment ID: []
+2026-04-13 07:19:35.185 [info] ccreq:15dd5028.copilotmd | success | nes-callisto-003 | 579ms | [XtabProvider]
+2026-04-13 07:19:35.740 [info] ccreq:9afa4274.copilotmd | markdown

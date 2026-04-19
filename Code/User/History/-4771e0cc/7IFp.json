@@ -1,0 +1,12 @@
+{
+    "workbench.colorTheme": "Dracula Theme",
+    "editor.lineNumbers": "relative",
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#00000011",
+        "editor.selectionForeground": "#ff0000",
+    },
+    "editor.fontSize": 13,
+    "editor.formatOnSave": true,
+    "keyboard.dispatch": "keyCode",
+    "editor.fontFamily": "'FiraCode Mono', 'monospace', monospace"
+}

@@ -1,0 +1,65 @@
+name: local-lama-assistant
+version: 1.0.0
+schema: v1
+
+models:
+  - name: qwen3-coder-30b
+    provider: lmstudio
+    model: qwen/qwen3-coder-30b
+    roles:
+      - chat
+      - edit
+      - apply
+      - autocomplete
+      - summarize
+    capabilities:
+      - tool_use
+
+  - name: qwen3-14b
+    provider: lmstudio
+    model: qwen/qwen3-14b
+    roles:
+      - chat
+      - edit
+      - apply
+      - autocomplete
+    capabilities:
+      - tool_use
+
+  - name: codellama-13b
+    provider: lmstudio
+    model: thebloke/codellama-13b-instruct
+    roles:
+      - chat
+      - edit
+      - apply
+    capabilities:
+      - tool_use
+
+  - name: gpt-oss-20b
+    provider: lmstudio
+    model: openai/gpt-oss-20b
+    roles:
+      - chat
+      - edit
+      - apply
+      - autocomplete
+      - summarize
+    capabilities:
+      - tool_use
+ 
+  - name: embeddings-nomic
+    provider: lmstudio
+    model: text-embedding-nomic-embed-text-v1.5
+    roles:
+      - embed
+
+context:
+  - provider: diff
+  - provider: codebase
+  - provider: url
+  - provider: folder
+  - provider: terminal
+  - provider: code
+  - provider: file
+  - provider: problems

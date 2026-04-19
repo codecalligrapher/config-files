@@ -1,0 +1,8 @@
+{
+    "workbench.colorTheme": "Dracula Theme",
+    "editor.lineNumbers": "relative", 
+    "workbench.colorCustomizations": {
+    "editor.lineHighlightBackground": "#00000000",
+    "editor.lineHighlightBorder": "#0000ff"
+}
+}

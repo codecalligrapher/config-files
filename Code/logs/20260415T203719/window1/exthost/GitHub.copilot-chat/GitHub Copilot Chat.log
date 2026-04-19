@@ -1,0 +1,73 @@
+2026-04-15 20:37:20.808 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-15 20:37:20.808 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-15 20:37:20.808 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-15 20:37:20.808 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-15 20:37:20.830 [info] Logged in as codecalligrapher
+2026-04-15 20:37:20.833 [info] Using the Electron fetcher.
+2026-04-15 20:37:21.083 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-04-15 20:37:21.651 [info] Got Copilot token for codecalligrapher
+2026-04-15 20:37:21.651 [info] Copilot Chat: 0.38.2, VS Code: 1.110.0
+2026-04-15 20:37:21.657 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-15 20:37:21.657 [info] activationBlocker from 'languageModelAccess' took for 588ms
+2026-04-15 20:37:21.867 [info] [CopilotCLI] MCP server started. Lock file: /home/aadi/.copilot/ide/658901b5-1ef1-4b42-a140-0de0cca9cfb9.lock
+2026-04-15 20:37:21.867 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-WpMBBU/mcp.sock#%2Fmcp
+2026-04-15 20:37:21.916 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-15 20:37:21.916 [info] copilot token sku: free_limited_copilot
+2026-04-15 20:37:21.916 [info] ConversationFeature: Activating contributions
+2026-04-15 20:37:21.916 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-15 20:37:21.923 [info] Registering default platform agent...
+2026-04-15 20:37:21.923 [info] [ChatDebugLogProvider] Registering chat debug log provider
+2026-04-15 20:37:21.923 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-15 20:37:21.924 [info] [code-referencing] Public code references are enabled.
+2026-04-15 20:37:21.924 [info] activationBlocker from 'conversationFeature' took for 857ms
+2026-04-15 20:37:21.982 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-04-15 20:37:22.409 [info] Fetched model metadata in 1334ms 7efc60e2-395f-4a64-9420-07ce46f8e44b
+2026-04-15 20:37:22.414 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-15 20:37:22.415 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-15 20:37:22.429 [info] Latest entry: ccreq:latest.copilotmd
+2026-04-15 20:37:22.429 [info] ccreq:9ea89aa6.copilotmd | markdown
+2026-04-15 20:38:11.627 [info] [fetchCompletions] Request 0461782f-ff6a-42b6-b8e3-f9fd4e9bd1b6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 318.1225029999987ms
+2026-04-15 20:38:11.995 [info] [fetchCompletions] Request 2b6ee1ef-0cdc-4b9f-9f89-5ecefa97ef0f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 226.7317350000012ms
+2026-04-15 20:38:11.997 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-15 20:38:12.037 [error] [AsyncCompletionManager] [2b6ee1ef-0cdc-4b9f-9f89-5ecefa97ef0f] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.<anonymous> (node:internal/streams/end-of-stream:61:21)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:165:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:166:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-04-15 20:38:12.456 [info] [fetchCompletions] Request f9f97454-8ab2-48d4-814d-e1056061b75b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 219.200625999998ms
+2026-04-15 20:38:12.522 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-15 20:38:12.525 [info] ccreq:129c0dad.copilotmd | markdown
+2026-04-15 20:38:16.410 [info] [fetchCompletions] Request b1651673-0fc8-493e-8b43-6bbd738699ff at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 282.8661740000025ms
+2026-04-15 20:38:16.743 [info] [fetchCompletions] Request 8d78d9c1-e1d6-4ca5-8925-76aad59912d4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 246.87532600000122ms
+2026-04-15 20:38:16.746 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-15 20:38:16.797 [info] ccreq:6aa82f14.copilotmd | markdown
+2026-04-15 20:38:17.116 [info] [fetchCompletions] Request 095c2991-7ce0-4300-848e-24497f4b0ec9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 224.78719999999885ms
+2026-04-15 20:38:17.118 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-15 20:38:17.167 [info] ccreq:4e329c44.copilotmd | markdown
+2026-04-15 20:38:19.329 [info] message 0 returned. finish reason: [stop]
+2026-04-15 20:38:19.330 [info] request done: requestId: [90393b66-1e99-4c0a-bb6b-033530d92ba1] model deployment ID: []
+2026-04-15 20:38:19.637 [info] ccreq:345abe6f.copilotmd | success | nes-callisto-003 | 642ms | [XtabProvider]
+2026-04-15 20:38:19.640 [info] ccreq:6ab19312.copilotmd | markdown
+2026-04-16 07:23:41.533 [info] Logged in as codecalligrapher
+2026-04-16 07:23:42.095 [info] Got Copilot token for codecalligrapher
+2026-04-16 07:23:42.095 [info] Copilot Chat: 0.38.2, VS Code: 1.110.0
+2026-04-16 07:23:42.102 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-16 07:23:42.102 [info] copilot token sku: free_limited_copilot
+2026-04-16 07:23:42.102 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-16 07:23:42.102 [info] [code-referencing] Public code references are enabled.
+2026-04-16 07:23:42.512 [info] Fetched model metadata in 411ms de987bb4-0f54-43a7-890e-e298d8877ead
+2026-04-16 07:23:42.580 [info] ccreq:08ed8571.copilotmd | markdown

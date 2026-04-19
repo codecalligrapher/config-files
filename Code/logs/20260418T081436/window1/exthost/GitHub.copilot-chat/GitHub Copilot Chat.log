@@ -1,0 +1,97 @@
+2026-04-18 08:14:38.194 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-18 08:14:38.194 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-18 08:14:38.194 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-18 08:14:38.194 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-18 08:14:38.238 [info] Logged in as codecalligrapher
+2026-04-18 08:14:38.241 [info] Using the Electron fetcher.
+2026-04-18 08:14:42.557 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-04-18 08:14:43.002 [info] [CopilotCLI] MCP server started. Lock file: /home/aadi/.copilot/ide/f925de57-f0ec-4118-a872-490c3bef909a.lock
+2026-04-18 08:14:43.002 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-PdcJ2c/mcp.sock#%2Fmcp
+2026-04-18 08:14:43.622 [info] Got Copilot token for codecalligrapher
+2026-04-18 08:14:43.622 [info] Copilot Chat: 0.38.2, VS Code: 1.110.0
+2026-04-18 08:14:43.628 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-18 08:14:43.629 [info] activationBlocker from 'languageModelAccess' took for 1092ms
+2026-04-18 08:14:43.671 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-18 08:14:43.671 [info] copilot token sku: free_limited_copilot
+2026-04-18 08:14:43.671 [info] ConversationFeature: Activating contributions
+2026-04-18 08:14:43.671 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-18 08:14:43.674 [info] Registering default platform agent...
+2026-04-18 08:14:43.675 [info] [ChatDebugLogProvider] Registering chat debug log provider
+2026-04-18 08:14:43.675 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-18 08:14:43.676 [info] [code-referencing] Public code references are enabled.
+2026-04-18 08:14:43.677 [info] activationBlocker from 'conversationFeature' took for 1145ms
+2026-04-18 08:14:43.680 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-18 08:14:43.681 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-18 08:14:43.735 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-04-18 08:14:44.020 [info] Fetched model metadata in 1474ms ac10e5ad-5b7f-4370-87da-5e40b9b5d3a4
+2026-04-18 08:14:44.089 [info] Latest entry: ccreq:latest.copilotmd
+2026-04-18 08:14:44.089 [info] ccreq:235c4f33.copilotmd | markdown
+2026-04-18 08:18:30.278 [info] [fetchCompletions] Request 34da49b5-07b8-4781-8566-3ebedffd56ad at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 899.693683999998ms
+2026-04-18 08:18:30.453 [info] [fetchCompletions] Request 6c52a614-89a8-4583-82f8-0e5a610ce5eb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 854.3960179999995ms
+2026-04-18 08:18:30.466 [info] [fetchCompletions] Request 51842f69-a0da-422a-bff2-1cf5a1972047 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 557.7809399999969ms
+2026-04-18 08:18:30.533 [error] [AsyncCompletionManager] [51842f69-a0da-422a-bff2-1cf5a1972047] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.<anonymous> (node:internal/streams/end-of-stream:61:21)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:165:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:166:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-04-18 08:18:31.161 [info] [fetchCompletions] Request 5115f5d0-f2e4-4947-a9ee-0da2e55a3bc4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 428.94745099998545ms
+2026-04-18 08:18:31.226 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-18 08:18:31.312 [info] ccreq:53bf0201.copilotmd | markdown
+2026-04-18 08:18:33.455 [info] message 0 returned. finish reason: [stop]
+2026-04-18 08:18:33.455 [info] request done: requestId: [a8428452-3b6c-4ce1-9644-0a501dac6427] model deployment ID: []
+2026-04-18 08:18:33.619 [info] ccreq:9de6b9c7.copilotmd | success | nes-callisto-003 | 800ms | [XtabProvider]
+2026-04-18 08:18:33.622 [info] ccreq:d9cc3317.copilotmd | markdown
+2026-04-18 08:18:33.622 [info] ccreq:777d2127.copilotmd | markdown
+2026-04-18 08:18:34.023 [info] [fetchCompletions] Request c2bdf1e7-523d-4fac-a216-55f98a649168 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 505.3844800000079ms
+2026-04-18 08:18:34.088 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-18 08:18:34.096 [info] ccreq:b0b4df4d.copilotmd | markdown
+2026-04-18 08:18:34.191 [info] [fetchCompletions] Request 7dc5f28f-b896-456f-9483-a99d6854631d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 429.1954909999913ms
+2026-04-18 08:18:34.202 [error] [AsyncCompletionManager] [7dc5f28f-b896-456f-9483-a99d6854631d] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.<anonymous> (node:internal/streams/end-of-stream:61:21)
+	at IncomingMessage.<anonymous> (node:internal/util:570:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:165:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:166:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-04-18 08:18:34.651 [info] [fetchCompletions] Request 1aec2ad6-452b-4e0d-8a47-291170ba47a6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 446.80665399998543ms
+2026-04-18 08:18:35.442 [info] [fetchCompletions] Request 7c0d9735-7a78-4757-80ac-5dc3bcff9737 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 469.8656220000121ms
+2026-04-18 08:18:35.488 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-18 08:18:35.491 [info] ccreq:23101e76.copilotmd | markdown
+2026-04-18 08:18:38.382 [info] message 0 returned. finish reason: [stop]
+2026-04-18 08:18:38.382 [info] request done: requestId: [17226a95-33a9-449a-b6c3-83e2b676b6d4] model deployment ID: []
+2026-04-18 08:18:38.384 [info] ccreq:fbb576cf.copilotmd | success | nes-callisto-003 | 521ms | [XtabProvider]
+2026-04-18 08:18:39.011 [info] ccreq:c27d3afe.copilotmd | markdown
+2026-04-18 08:18:40.100 [info] [fetchCompletions] Request 034bc8e5-4c3a-496d-9219-f771cf71b400 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 555.8246869999857ms
+2026-04-18 08:18:40.934 [info] [fetchCompletions] Request 75c6cce5-69f9-415e-9c5f-39c6a7943f68 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 444.0273200000229ms
+2026-04-18 08:18:40.936 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-18 08:18:40.991 [info] ccreq:6e1918e5.copilotmd | markdown
+2026-04-18 08:18:43.154 [info] message 0 returned. finish reason: [stop]
+2026-04-18 08:18:43.155 [info] request done: requestId: [893a4bca-db75-4363-926a-40ba77ba0b68] model deployment ID: []
+2026-04-18 08:18:43.156 [info] ccreq:76194023.copilotmd | success | nes-callisto-003 | 566ms | [XtabProvider]
+2026-04-18 08:18:43.159 [info] ccreq:ffcf2587.copilotmd | markdown

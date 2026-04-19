@@ -1,0 +1,57 @@
+2026-04-19 10:10:09.403 [info] Extension host with pid 167250 started
+2026-04-19 10:10:09.403 [info] Skipping acquiring lock for /home/aadi/.config/Code/User/workspaceStorage/8db7329ec9def50abc905bc9003c9227.
+2026-04-19 10:10:09.680 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-04-19 10:10:09.696 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2026-04-19 10:10:09.699 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-04-19 10:10:09.711 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2026-04-19 10:10:10.631 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-04-19 10:10:10.741 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-04-19 10:10:10.809 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-04-19 10:10:10.835 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-19 10:10:10.962 [info] Eager extensions activated
+2026-04-19 10:10:10.966 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-19 10:10:10.969 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-19 10:10:10.997 [info] ExtensionService#_doActivateExtension Continue.continue, startup: false, activationEvent: 'onStartupFinished'
+2026-04-19 10:10:11.483 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-containers, startup: false, activationEvent: 'onStartupFinished'
+2026-04-19 10:10:11.596 [info] ExtensionService#_doActivateExtension vscodevim.vim, startup: false, activationEvent: 'onStartupFinished'
+2026-04-19 10:10:11.670 [info] ExtensionService#_doActivateExtension zhuangtongfa.material-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-04-19 10:10:11.799 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-19 10:10:11.810 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-19 10:10:11.855 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-19 10:10:14.285 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2533
+2026-04-19 10:10:16.171 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2534
+2026-04-19 10:10:19.701 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2534
+2026-04-19 10:10:26.584 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2535
+2026-04-19 10:10:29.183 [error] Error: SQLITE_IOERR: disk I/O error
+--> in Database#exec('CREATE TABLE IF NOT EXISTS tag_catalog (\n' +
+  '            id INTEGER PRIMARY KEY AUTOINCREMENT,\n' +
+  '            dir STRING NOT NULL,\n' +
+  '            branch STRING NOT NULL,\n' +
+  '            artifactId STRING NOT NULL,\n' +
+  '            path STRING NOT NULL,\n' +
+  '            cacheKey STRING NOT NULL,\n' +
+  '            lastUpdated INTEGER NOT NULL\n' +
+  '        )', [Function (anonymous)])
+	at new Promise (<anonymous>)
+2026-04-19 10:10:29.293 [error] Error: SQLITE_IOERR: disk I/O error
+--> in Database#exec('CREATE TABLE IF NOT EXISTS tag_catalog (\n' +
+  '            id INTEGER PRIMARY KEY AUTOINCREMENT,\n' +
+  '            dir STRING NOT NULL,\n' +
+  '            branch STRING NOT NULL,\n' +
+  '            artifactId STRING NOT NULL,\n' +
+  '            path STRING NOT NULL,\n' +
+  '            cacheKey STRING NOT NULL,\n' +
+  '            lastUpdated INTEGER NOT NULL\n' +
+  '        )', [Function (anonymous)])
+	at new Promise (<anonymous>)
+2026-04-19 10:10:30.037 [info] ExtensionService#_doActivateExtension tamasfe.even-better-toml, startup: false, activationEvent: 'onLanguage:toml'
+2026-04-19 10:10:30.785 [error] Error: SQLITE_ERROR: no such table: indexing_lock
+2026-04-19 10:10:33.465 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2538
+2026-04-19 10:10:35.787 [error] Error: SQLITE_ERROR: no such table: indexing_lock
+2026-04-19 10:10:35.977 [error] Error: SQLITE_ERROR: no such table: indexing_lock
+2026-04-19 10:10:40.346 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2538
+2026-04-19 10:10:47.207 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2539
+2026-04-19 10:11:16.239 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2538
+2026-04-19 10:11:19.041 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2538
+2026-04-19 10:11:21.380 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2538
+2026-04-19 10:11:26.527 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2538

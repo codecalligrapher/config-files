@@ -1,0 +1,20 @@
+name: eu_job_scanner
+description: >
+  Searches Arbeitnow for European ML Engineer, Data Scientist, AI Engineer,
+  and MLOps job listings that include visa sponsorship. Scores and deduplicates
+  results across runs. Use when the user asks to find EU AI/ML jobs with
+  visa sponsorship or relocation assistance.
+parameters:
+  type: object
+  properties:
+    roles:
+      type: array
+      items:
+        type: string
+      default: ["machine learning engineer", "data scientist", "ai engineer", "mlops"]
+    max_per_role:
+      type: integer
+      default: 10
+    score_threshold:
+      type: number
+      default: 0.6

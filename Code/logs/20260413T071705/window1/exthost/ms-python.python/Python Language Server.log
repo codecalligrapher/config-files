@@ -1,0 +1,37 @@
+2026-04-13 07:17:09.908 [info] (7417): Server root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-04-13 07:17:09.908 [info] (7417): Pylance language server 2026.2.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-04-13 07:17:09.910 [info] (7417): Starting service instance "f1-finishing-position" for workspace "/home/aadi/projects/f1-finishing-position"
+2026-04-13 07:17:10.268 [info] (7417): FG(f1-finishing-position): Setting environmentName for service "f1-finishing-position": "f1-finishing-position (3.14.3)"
+2026-04-13 07:17:10.268 [info] (7417): FG(f1-finishing-position): Setting pythonPath for service "f1-finishing-position": "/home/aadi/projects/f1-finishing-position/.venv/bin/python"
+2026-04-13 07:17:10.268 [info] (7417): FG(f1-finishing-position): No include entries specified; assuming /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:10.269 [info] (7417): FG(f1-finishing-position): Auto-excluding **/node_modules
+2026-04-13 07:17:10.269 [info] (7417): FG(f1-finishing-position): Auto-excluding **/__pycache__
+2026-04-13 07:17:10.269 [info] (7417): FG(f1-finishing-position): Auto-excluding **/.*
+2026-04-13 07:17:10.337 [info] (7417): FG(f1-finishing-position): Assuming Python version 3.14.3.final.0
+2026-04-13 07:17:10.355 [info] (7417): [Editable Installs] Starting dynamic pth file resolution for Python: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:10.355 [info] (7417): [Editable Installs] No sandbox available for Python /home/aadi/projects/f1-finishing-position/.venv/bin/python. Dynamic pth file resolution requires Python 3.13 or later.
+2026-04-13 07:17:10.360 [info] (7417): FG(f1-finishing-position): No source files found.
+2026-04-13 07:17:10.367 [info] (7417): Settings have not changed. Skipping update.
+2026-04-13 07:17:10.369 [info] (7417): Settings have not changed. Skipping update.
+2026-04-13 07:17:10.372 [info] (7417): Settings have not changed. Skipping update.
+2026-04-13 07:17:10.374 [info] (7417): Settings have not changed. Skipping update.
+2026-04-13 07:17:11.094 [info] (7417): PQ(f1-finishing-position): Priority queue background worker(2) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-04-13 07:17:11.094 [info] (7417): PQ(f1-finishing-position): Priority queue background worker(2) started
+2026-04-13 07:17:11.095 [info] (7417): FG(f1-finishing-position): IDX(f1-finishing-position): Indexer background runner(3) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (index)
+2026-04-13 07:17:11.095 [info] (7417): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing(3) started
+2026-04-13 07:17:11.106 [info] (7417): FG(f1-finishing-position): IDX(f1-finishing-position): scanned(3) 239 files over 1 exec env
+2026-04-13 07:17:11.112 [info] (7417): Starting service instance "f1-finishing-position" for workspace "/home/aadi/projects/f1-finishing-position"
+2026-04-13 07:17:11.198 [info] (7417): FG(f1-finishing-position): Setting environmentName for service "f1-finishing-position": "f1-finishing-position (3.14.3)"
+2026-04-13 07:17:11.198 [info] (7417): FG(f1-finishing-position): Setting pythonPath for service "f1-finishing-position": "/home/aadi/.local/bin/python"
+2026-04-13 07:17:11.200 [info] (7417): FG(f1-finishing-position): No include entries specified; assuming /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:11.201 [info] (7417): FG(f1-finishing-position): Auto-excluding **/node_modules
+2026-04-13 07:17:11.201 [info] (7417): FG(f1-finishing-position): Auto-excluding **/__pycache__
+2026-04-13 07:17:11.201 [info] (7417): FG(f1-finishing-position): Auto-excluding **/.*
+2026-04-13 07:17:11.209 [info] (7417): FG(f1-finishing-position): Assuming Python version 3.14.3.final.0
+2026-04-13 07:17:11.306 [info] (7417): FG(f1-finishing-position): No source files found.
+2026-04-13 07:17:11.519 [info] (7417): PQ(f1-finishing-position): Priority queue background worker(5) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-04-13 07:17:11.520 [info] (7417): PQ(f1-finishing-position): Priority queue background worker(5) started
+2026-04-13 07:17:12.624 [info] (7417): FG(f1-finishing-position): IDX(f1-finishing-position): indexed(3) 239 files over 1 exec env
+2026-04-13 07:17:12.910 [info] (7417): FG(f1-finishing-position): IDX(f1-finishing-position): scanned(3) 10 files over 1 exec env
+2026-04-13 07:17:12.964 [info] (7417): FG(f1-finishing-position): IDX(f1-finishing-position): indexed(3) 10 files over 1 exec env
+2026-04-13 07:17:12.964 [info] (7417): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing finished(3).

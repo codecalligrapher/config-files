@@ -1,0 +1,49 @@
+{
+    "models": {
+        "providers": {
+            "ollama": {
+                "baseUrl": "http://ollama:11434/v1",
+                "apiKey": "ollama-local",
+                "api": "openai-responses",
+                "models": [
+                    {
+                        "id": "qwen3:14b",
+                        "name": "Qwen3 14B",
+                        "contextWindow": 131072,
+                        "maxOutput": 4096
+                    }
+                ]
+            }
+        }
+    },
+    "agents": {
+        "defaults": {
+            "model": {
+                "primary": "ollama/qwen3:14b"
+            }
+        }
+    },
+    "channels": {
+        "telegram": {
+            "enabled": true,
+            "token": "${TELEGRAM_BOT_TOKEN}",
+            "allowed_users": [
+                "${TELEGRAM_USER_ID}"
+            ]
+        }
+    },
+    "skills": {
+        "custom_skills_path": "/home/openclaw/config/skills/custom",
+        "enabled_custom": [
+            "eu_job_scanner"
+        ]
+    },
+    "crons": [
+        {
+            "name": "daily_job_scan",
+            "schedule": "0 8 * * *",
+            "message": "Run the EU job scanner for ML Engineer, Data Scientist, AI Engineer, MLOps roles with visa sponsorship in Europe. Score each result and report only the top 5 new listings.",
+            "channel": "telegram"
+        }
+    ]
+}

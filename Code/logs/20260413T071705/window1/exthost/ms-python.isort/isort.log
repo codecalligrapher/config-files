@@ -1,0 +1,232 @@
+2026-04-13 07:17:09.512 [info] Name: isort
+2026-04-13 07:17:09.512 [info] Module: isort
+2026-04-13 07:17:09.512 [info] Python extension loading
+2026-04-13 07:17:09.512 [info] Waiting for interpreter from python extension.
+2026-04-13 07:17:09.561 [info] No interpreter found from setting isort.interpreter
+2026-04-13 07:17:09.561 [info] Getting interpreter from ms-python.python extension for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.601 [info] No interpreter found from setting isort.interpreter
+2026-04-13 07:17:09.602 [info] Getting interpreter from ms-python.python extension for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.602 [info] Python extension loaded
+2026-04-13 07:17:09.674 [info] Interpreter from ms-python.python extension for /home/aadi/projects/f1-finishing-position: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.674 [info] No interpreter found from setting isort.interpreter
+2026-04-13 07:17:09.674 [info] Getting interpreter from ms-python.python extension for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.675 [info] Interpreter from ms-python.python extension for /home/aadi/projects/f1-finishing-position: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.675 [info] No interpreter found from setting isort.interpreter
+2026-04-13 07:17:09.675 [info] Getting interpreter from ms-python.python extension for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.736 [info] Interpreter from ms-python.python extension for /home/aadi/projects/f1-finishing-position: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.740 [info] Server run command: /home/aadi/.local/bin/python /home/aadi/.vscode/extensions/ms-python.isort-2025.0.0/bundled/tool/lsp_server.py
+2026-04-13 07:17:09.741 [info] Server: Start requested.
+2026-04-13 07:17:09.759 [info] Interpreter from ms-python.python extension for /home/aadi/projects/f1-finishing-position: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.761 [info] Server run command: /home/aadi/.local/bin/python /home/aadi/.vscode/extensions/ms-python.isort-2025.0.0/bundled/tool/lsp_server.py
+2026-04-13 07:17:09.761 [info] Server: Start requested.
+2026-04-13 07:17:10.194 [info] CWD Server: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:10.194 [info] CWD Server: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:10.199 [info] sys.path used to run Server:
+   /home/aadi/.vscode/extensions/ms-python.isort-2025.0.0/bundled/libs
+   /home/aadi/.vscode/extensions/ms-python.isort-2025.0.0/bundled/tool
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python314.zip
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/lib-dynload
+   /home/aadi/.local/lib/python3.14/site-packages
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/site-packages
+2026-04-13 07:17:10.199 [info] sys.path used to run Server:
+   /home/aadi/.vscode/extensions/ms-python.isort-2025.0.0/bundled/libs
+   /home/aadi/.vscode/extensions/ms-python.isort-2025.0.0/bundled/tool
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python314.zip
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/lib-dynload
+   /home/aadi/.local/lib/python3.14/site-packages
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/site-packages
+2026-04-13 07:17:10.206 [info] Settings used to run Server:
+[
+    {
+        "check": false,
+        "cwd": "/home/aadi/projects/f1-finishing-position",
+        "workspace": "file:///home/aadi/projects/f1-finishing-position",
+        "args": [],
+        "path": [],
+        "severity": {
+            "W": "Warning",
+            "E": "Hint"
+        },
+        "interpreter": [
+            "/home/aadi/.local/bin/python"
+        ],
+        "importStrategy": "useBundled",
+        "showNotifications": "off"
+    }
+]
+
+2026-04-13 07:17:10.206 [info] Settings used to run Server:
+[
+    {
+        "check": false,
+        "cwd": "/home/aadi/projects/f1-finishing-position",
+        "workspace": "file:///home/aadi/projects/f1-finishing-position",
+        "args": [],
+        "path": [],
+        "severity": {
+            "W": "Warning",
+            "E": "Hint"
+        },
+        "interpreter": [
+            "/home/aadi/.local/bin/python"
+        ],
+        "importStrategy": "useBundled",
+        "showNotifications": "off"
+    }
+]
+
+2026-04-13 07:17:10.215 [info] Global settings:
+{
+    "check": false,
+    "cwd": "/home/aadi",
+    "workspace": "/home/aadi",
+    "args": [],
+    "path": [],
+    "severity": {
+        "W": "Warning",
+        "E": "Hint"
+    },
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off"
+}
+
+2026-04-13 07:17:10.215 [info] Global settings:
+{
+    "check": false,
+    "cwd": "/home/aadi",
+    "workspace": "/home/aadi",
+    "args": [],
+    "path": [],
+    "severity": {
+        "W": "Warning",
+        "E": "Hint"
+    },
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off"
+}
+
+2026-04-13 07:17:10.217 [info] /home/aadi/.local/bin/python -m isort --version-number
+2026-04-13 07:17:10.217 [info] /home/aadi/.local/bin/python -m isort --version-number
+2026-04-13 07:17:10.219 [info] CWD Linter: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:10.219 [info] CWD Linter: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:10.223 [info] Version info for isort running for /home/aadi/projects/f1-finishing-position:
+5.13.2
+
+2026-04-13 07:17:10.223 [info] Version info for isort running for /home/aadi/projects/f1-finishing-position:
+5.13.2
+
+2026-04-13 07:17:10.230 [info] SUPPORTED isort>=5.10.1
+FOUND isort==5.13.2
+
+2026-04-13 07:17:10.230 [info] SUPPORTED isort>=5.10.1
+FOUND isort==5.13.2
+
+2026-04-13 07:17:10.246 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (1)'.
+2026-04-13 07:17:10.247 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (2)'.
+2026-04-13 07:17:10.248 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (3)'.
+2026-04-13 07:17:10.248 [info] [Trace - 7:17:10 AM] Sending notification '$/cancelRequest'.
+2026-04-13 07:17:10.248 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (1)'.
+2026-04-13 07:17:10.248 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (4)'.
+2026-04-13 07:17:10.249 [info] [Trace - 7:17:10 AM] Sending notification '$/cancelRequest'.
+2026-04-13 07:17:10.249 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (2)'.
+2026-04-13 07:17:10.249 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (5)'.
+2026-04-13 07:17:10.249 [info] [Trace - 7:17:10 AM] Sending notification '$/cancelRequest'.
+2026-04-13 07:17:10.250 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (3)'.
+2026-04-13 07:17:10.250 [info] [Trace - 7:17:10 AM] Sending request 'textDocument/codeAction - (6)'.
+2026-04-13 07:17:10.257 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.257 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.258 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.258 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.260 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.260 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.260 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.261 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.261 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.261 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.261 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.261 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.262 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.262 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.262 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.262 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.262 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.262 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.263 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.264 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.264 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.264 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.264 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.266 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.267 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.267 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.267 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.267 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.267 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.268 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.268 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.268 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.268 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.268 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.268 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.268 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.269 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.270 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.271 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.272 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.272 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.272 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.272 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.272 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.272 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.272 [info] [Trace - 7:17:10 AM] Received notification 'textDocument/publishDiagnostics'.
+2026-04-13 07:17:10.273 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (1)' in 27ms.
+2026-04-13 07:17:10.273 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (1)' in 25ms.
+2026-04-13 07:17:10.273 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (2)' in 26ms.
+2026-04-13 07:17:10.273 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (2)' in 24ms.
+2026-04-13 07:17:10.274 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (3)' in 26ms.
+2026-04-13 07:17:10.274 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (3)' in 24ms.
+2026-04-13 07:17:10.274 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (4)' in 26ms.
+2026-04-13 07:17:10.274 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (5)' in 25ms.
+2026-04-13 07:17:10.274 [info] [Trace - 7:17:10 AM] Received response 'textDocument/codeAction - (6)' in 24ms.

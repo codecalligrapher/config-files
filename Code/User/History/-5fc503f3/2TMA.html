@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hunger Games Leaderboard</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Oswald:wght@400;500;700&family=Source+Code+Pro:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #0d0a07;
+        }
+
+        .hg-wrap {
+            background: #0d0a07;
+            min-height: 100vh;
+            padding: 20px 10px;
+            font-family: 'Oswald', sans-serif;
+        }
+
+        .hg-title {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            font-weight: 900;
+            text-align: center;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: #c9922a;
+            margin-bottom: 4px;
+        }
+
+        .hg-sub {
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            text-align: center;
+            letter-spacing: 5px;
+            color: #7a5c2a;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .hg-divider {
+            width: 200px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #c9922a88, transparent);
+            margin: 0 auto 16px;
+        }
+
+        .hg-grid {
+            display: flex;
+            gap: 10px;
+            max-width: 1200px;
+            margin: 0 auto;
+            align-items: flex-start;
+        }
+
+        .hg-tier {
+            flex: 1;
+            min-width: 0;
+            border-radius: 10px;
+            padding: 14px 10px;
+        }
+
+        .hg-tier-label {
+            font-family: 'Cinzel', serif;
+            font-size: 15px;
+            letter-spacing: 4px;
+            text-align: center;
+            margin-bottom: 2px;
+            text-transform: uppercase;
+        }
+
+        .hg-tier-name {
+            font-family: 'Cinzel', serif;
+            font-size: 15px;
+            font-weight: 900;
+            text-align: center;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 2px;
+        }
+
+        .hg-tier-motto {
+            font-size: 9px;
+            text-align: center;
+            letter-spacing: 1.5px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            opacity: 0.65;
+        }
+
+        .hg-sep {
+            height: 1px;
+            margin: 0 16px 12px;
+        }
+
+        .podium {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            gap: 4px;
+            margin-bottom: 14px;
+        }
+
+        .pod-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex: 1;
+        }
+
+        .pod-medal {
+            font-size: 18px;
+            margin-bottom: 2px;
+        }
+
+        .pod-name {
+            font-family: 'Cinzel', serif;
+            font-size: 20px;
+            font-weight: 700;
+            text-align: center;
+            color: #f5e6c8;
+            line-height: 1.2;
+            margin-bottom: 2px;
+        }
+
+        .pod-score {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .pod-bar {
+            width: 100%;
+            border-radius: 4px 4px 0 0;
+            margin-top: 4px;
+        }
+
+        .pod-delta {
+            font-size: 18px;
+            margin-top: 2px;
+        }
+
+        .hg-row {
+            display: flex;
+            align-items: center;
+            padding: 4px 6px;
+            border-radius: 4px;
+        }
+
+        .hg-row:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .row-rank {
+            width: 18px;
+            font-family: 'Source Code Pro', monospace;
+            font-size: 9px;
+            color: #4a3a1a;
+            text-align: right;
+            margin-right: 5px;
+        }
+
+        .row-delta {
+            width: 12px;
+            font-size: 18px;
+            text-align: center;
+            margin-right: 6px;
+        }
+
+        .row-name {
+            flex: 1;
+            font-family: 'Cinzel', serif;
+            font-size: 15px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: #c4a96a;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .row-bar-wrap {
+            width: 50px;
+            margin-right: 6px;
+        }
+
+        .row-bar {
+            height: 3px;
+            border-radius: 2px;
+        }
+
+        .row-score {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 18px;
+            font-weight: 600;
+            width: 30px;
+            text-align: right;
+        }
+
+        .up {
+            color: #7bc47a;
+        }
+
+        .down {
+            color: #c46a4a;
+        }
+
+        .same {
+            color: #4a3a1a;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hg-wrap">
+        <div class="hg-title">The Hunger Games League</div>
+        <div class="hg-sub">Run &bull; Survive &bull; Evolve</div>
+        <div class="hg-divider"></div>
+        <div class="hg-grid" id="hg-grid"></div>
+    </div>
+    <script>
+        const tiers = [
+            {
+                label: "Tier 1", name: "The Victors", motto: "The Elite. The Strong. The Champions.",
+                accent: "#c0392b", bg: "#150404", border: "#4a0d0d", glow: "#c0392b22", textMid: "#e07070",
+                entries: [
+                    ["Anil Ramnarine", 75.9, 0], ["Riaz", 66.1, 1], ["Becky Jankey", 60.2, -1], ["Ravi", 43.6, 1], ["Brandon Sowdagore", 41.8, -1],
+                    ["Brandon Harry", 41.1, -1], ["Darran", 39.2, -1], ["Vishal", 35.6, 0], ["Aadidev", 34.1, 0], ["Xavier", 12, 0],
+                    ["Dillon", 9, 0], ["Gerard", 6.5, 0], ["Cher Logie", 0, 0], ["Michael", 0, 0], ["Saadiya Sowdagore", 0, 0]
+                ]
+            },
+            {
+                label: "Tier 2", name: "The Tributes", motto: "The Competitors. The Fighters. The Hungry.",
+                accent: "#2e7d4a", bg: "#040f07", border: "#0d3318", glow: "#2e7d4a22", textMid: "#5db87a",
+                entries: [
+                    ["Trisha", 55.3, 0], ["Marisa", 43.6, 0], ["Varoon", 37.5, 0], ["Roma", 36.9, 0], ["Saara", 32.3, 0],
+                    ["Deneisha", 31, 0], ["Venita", 21.1, 0], ["Mekaael", 13.2, 0], ["Vash", 8.1, 0], ["Chris", 5.2, 0],
+                    ["Renata", 5, 0], ["Vikash", 2.2, 0], ["Monica", 0, 0], ["Parasram", 0, 0], ["Anil", 0, 0],
+                    ["Byron", 0, 0], ["Zach", 0, 0], ["Sheldon", 0, 0], ["Siddiq", 0, 0], ["Kelly", 0, 0], ["Kevon", 0, 0]
+                ]
+            },
+            {
+                label: "Tier 3", name: "Rising Tributes", motto: "The Beginners. The Learners. The Future.",
+                accent: "#8b5e2a", bg: "#0f0903", border: "#3a2008", glow: "#8b5e2a22", textMid: "#b8824a",
+                entries: [
+                    ["Afton", 22.5, 0], ["Nyla", 17.5, 0], ["Laurina", 12.3, 0], ["Sameera", 9, 0], ["Feli", 5, 0],
+                    ["Jahnvi", 3.1, 0], ["Angel Jaggernath", 2.5, 0], ["Nefisa", 0, 0], ["Adeel", 0, 0], ["Mahase", 0, 0],
+                    ["Amanda", 0, 0], ["Ambika", 0, 0], ["Cole", 0, 0], ["Darcell", 0, 0], ["Gregg", 0, 0],
+                    ["Jibryl", 0, 0], ["Mohan", 0, 0], ["Precious", 0, 0], ["Shania", 0, 0], ["Annalisa", 0, 0],
+                    ["Carissa", 0, 0], ["Jassy", 0, 0], ["Vandanna", 0, 0], ["Vishala", 0, 0], ["Angel", 0, 0]
+                ]
+            }
+        ];
+
+        const medals = ["🥇", "🥈", "🥉"];
+        const grid = document.getElementById("hg-grid");
+
+        function dH(d) {
+            if (d > 0) return '<span class="up">▲</span>';
+            if (d < 0) return '<span class="down">▼</span>';
+            return '<span class="same">―</span>';
+        }
+
+        tiers.forEach(t => {
+            const max = Math.max(...t.entries.map(e => e[1]), 1);
+            const col = document.createElement("div");
+            col.className = "hg-tier";
+            col.style.cssText = `background:${t.bg};border:1px solid ${t.border};box-shadow:0 0 30px ${t.glow},inset 0 1px 0 ${t.accent}33`;
+
+            let h = `
+        <div class="hg-tier-label" style="color:${t.accent}">${t.label}</div>
+        <div class="hg-tier-name" style="color:${t.accent}">${t.name}</div>
+        <div class="hg-tier-motto" style="color:${t.textMid}">${t.motto}</div>
+        <div class="hg-sep" style="background:linear-gradient(90deg,transparent,${t.accent}66,transparent)"></div>
+        <div class="podium">`;
+
+            [1, 0, 2].forEach(idx => {
+                const e = t.entries[idx];
+                const ht = [80, 55, 40][idx];
+                h += `
+          <div class="pod-item">
+            <span class="pod-medal">${medals[idx]}</span>
+            <div class="pod-name">${e[0]}</div>
+            <div class="pod-score" style="color:${t.accent}">${e[1]}</div>
+            <div class="pod-delta">${dH(e[2])}</div>
+            <div class="pod-bar" style="height:${ht}px;background:${t.accent}22;border-top:2px solid ${t.accent}99"></div>
+          </div>`;
+            });
+
+            h += `</div><div class="hg-sep" style="background:linear-gradient(90deg,transparent,${t.accent}33,transparent);margin-bottom:8px"></div>`;
+
+            t.entries.slice(3).forEach((e, i) => {
+                const w = (e[1] / max) * 100;
+                h += `
+          <div class="hg-row">
+            <span class="row-rank">${i + 4}</span>
+            <span class="row-delta">${dH(e[2])}</span>
+            <span class="row-name">${e[0]}</span>
+            <div class="row-bar-wrap"><div class="row-bar" style="width:${w}%;background:${t.accent};opacity:${e[1] === 0 ? 0.12 : 0.75}"></div></div>
+            <span class="row-score" style="color:${e[1] > 0 ? t.accent : '#3a2808'}">${e[1]}</span>
+          </div>`;
+            });
+
+            col.innerHTML = h;
+            grid.appendChild(col);
+        });
+    </script>
+</body>
+
+</html>

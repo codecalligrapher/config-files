@@ -1,0 +1,7 @@
+version: 3.9
+services:
+  pull-email:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: always

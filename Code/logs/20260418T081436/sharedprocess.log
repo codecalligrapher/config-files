@@ -1,0 +1,16 @@
+2026-04-18 08:14:45.125 [info] Getting Manifest... ms-vscode-remote.remote-containers
+2026-04-18 08:14:45.509 [info] Installing extension: ms-vscode-remote.remote-containers {"productVersion":{"version":"1.110.0","date":"2026-03-04T01:20:28.863Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/aadi/.vscode/extensions/extensions.json","path":"/home/aadi/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-04-18 08:14:46.820 [info] Extension signature verification result for ms-vscode-remote.remote-containers: Success. Internal Code: 0. Executed: true. Duration: 270ms.
+2026-04-18 08:14:46.863 [info] Extracted extension to file:///home/aadi/.vscode/extensions/ms-vscode-remote.remote-containers-0.454.0: ms-vscode-remote.remote-containers
+2026-04-18 08:14:46.871 [info] Renamed to /home/aadi/.vscode/extensions/ms-vscode-remote.remote-containers-0.454.0
+2026-04-18 08:14:46.884 [info] Marked extension as removed ms-vscode-remote.remote-containers-0.447.0
+2026-04-18 08:14:46.891 [info] Extension installed successfully: ms-vscode-remote.remote-containers vscode-userdata:/home/aadi/.vscode/extensions/extensions.json
+2026-04-18 08:15:07.768 [info] Getting Manifest... github.copilot-chat
+2026-04-18 08:15:08.020 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.116.0","date":"2026-04-15T00:45:56.062Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/aadi/.vscode/extensions/extensions.json","path":"/home/aadi/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-04-18 08:15:10.748 [info] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: true. Duration: 290ms.
+2026-04-18 08:15:10.949 [info] Extracted extension to file:///home/aadi/.vscode/extensions/github.copilot-chat-0.44.1: github.copilot-chat
+2026-04-18 08:15:10.959 [info] Renamed to /home/aadi/.vscode/extensions/github.copilot-chat-0.44.1
+2026-04-18 08:15:10.961 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 08:15:10.980 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 08:15:10.980 [error] Error while installing the extension github.copilot-chat Cannot read the extension from /home/aadi/.vscode/extensions/github.copilot-chat-0.44.1 vscode-userdata:/home/aadi/.vscode/extensions/extensions.json
+2026-04-18 08:15:10.998 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.

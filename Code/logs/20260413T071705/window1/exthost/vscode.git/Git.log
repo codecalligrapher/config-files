@@ -1,0 +1,29 @@
+2026-04-13 07:17:07.885 [info] [main] Log level: Info
+2026-04-13 07:17:07.885 [info] [main] Validating found git in: "git"
+2026-04-13 07:17:07.885 [info] [main] Using git "2.53.0" from "git"
+2026-04-13 07:17:07.885 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-13 07:17:07.885 [info] > git rev-parse --show-toplevel [50ms]
+2026-04-13 07:17:07.885 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2ms]
+2026-04-13 07:17:07.995 [info] [Model][openRepository] Opened repository (path): /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:07.995 [info] [Model][openRepository] Opened repository (real path): /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:07.995 [info] [Model][openRepository] Opened repository (kind): repository
+2026-04-13 07:17:08.220 [info] > git rev-parse --show-toplevel [24ms]
+2026-04-13 07:17:08.220 [info] > git config --get commit.template [26ms]
+2026-04-13 07:17:08.242 [info] > git rev-parse --show-toplevel [7ms]
+2026-04-13 07:17:08.242 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 07:17:08.258 [info] > git status -z -uall [12ms]
+2026-04-13 07:17:08.258 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2026-04-13 07:17:08.279 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-04-13 07:17:08.282 [info] > git rev-parse --show-toplevel [24ms]
+2026-04-13 07:17:08.283 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-13 07:17:08.284 [info] > git config --get --local branch.main.vscode-merge-base [2ms]
+2026-04-13 07:17:08.286 [info] > git config --get commit.template [11ms]
+2026-04-13 07:17:08.306 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [20ms]
+2026-04-13 07:17:08.334 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-04-13 07:17:08.347 [info] > git status -z -uall [10ms]
+2026-04-13 07:17:08.353 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-04-13 07:17:09.152 [info] > git check-ignore -v -z --stdin [121ms]
+2026-04-13 07:17:10.185 [info] > git config --get commit.template [54ms]
+2026-04-13 07:17:10.206 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-04-13 07:17:10.214 [info] > git status -z -uall [5ms]
+2026-04-13 07:17:10.215 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]

@@ -1,0 +1,47 @@
+2026-04-19 10:10:10.942 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-19 10:10:10.942 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-19 10:10:10.942 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-19 10:10:10.942 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-19 10:10:12.046 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-04-19 10:10:12.634 [info] [CopilotCLI] MCP server started. Lock file: /home/aadi/.copilot/ide/ff821425-f1a8-4d02-b90b-92a187250d89.lock
+2026-04-19 10:10:12.634 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-MkziBp/mcp.sock#%2Fmcp
+2026-04-19 10:10:12.653 [info] Logged in as codecalligrapher
+2026-04-19 10:10:12.655 [info] Using the Electron fetcher.
+2026-04-19 10:10:12.983 [info] Got Copilot token for codecalligrapher
+2026-04-19 10:10:12.983 [info] Copilot Chat: 0.38.2, VS Code: 1.110.0
+2026-04-19 10:10:12.994 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-19 10:10:12.995 [info] activationBlocker from 'languageModelAccess' took for 977ms
+2026-04-19 10:10:13.135 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-19 10:10:13.135 [info] copilot token sku: free_limited_copilot
+2026-04-19 10:10:13.135 [info] ConversationFeature: Activating contributions
+2026-04-19 10:10:13.135 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-19 10:10:13.146 [info] Registering default platform agent...
+2026-04-19 10:10:13.149 [info] [ChatDebugLogProvider] Registering chat debug log provider
+2026-04-19 10:10:13.149 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-19 10:10:13.149 [info] [code-referencing] Public code references are enabled.
+2026-04-19 10:10:13.150 [info] activationBlocker from 'conversationFeature' took for 1139ms
+2026-04-19 10:10:13.157 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-19 10:10:13.160 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-19 10:10:13.220 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-04-19 10:10:13.277 [info] Fetched model metadata in 1247ms 58f09704-52f2-4b0c-b15c-4b9eba3ba210
+2026-04-19 10:10:13.281 [info] Latest entry: ccreq:latest.copilotmd
+2026-04-19 10:10:13.281 [info] ccreq:967d3f1f.copilotmd | markdown
+2026-04-19 10:10:26.321 [info] ccreq:ed3d9660.copilotmd | markdown
+2026-04-19 10:10:26.437 [warning] [relatedFiles] unknown language ignore
+2026-04-19 10:10:26.652 [info] ccreq:051c75e2.copilotmd | markdown
+2026-04-19 10:10:26.884 [info] message 0 returned. finish reason: [stop]
+2026-04-19 10:10:26.884 [info] request done: requestId: [49ec00ec-e88d-4c6d-9e64-69167e4f6368] model deployment ID: []
+2026-04-19 10:10:26.988 [info] ccreq:f593c6df.copilotmd | markdown
+2026-04-19 10:10:27.147 [info] ccreq:d44a4799.copilotmd | success | nes-callisto-003 | 712ms | [XtabProvider]
+2026-04-19 10:10:27.153 [info] ccreq:a5caad19.copilotmd | markdown
+2026-04-19 10:10:27.154 [info] ccreq:7a2bf664.copilotmd | markdown
+2026-04-19 10:10:27.183 [info] ccreq:af8138d6.copilotmd | markdown
+2026-04-19 10:10:27.566 [info] message 0 returned. finish reason: [stop]
+2026-04-19 10:10:27.566 [info] request done: requestId: [4b9dfffa-464e-4d4d-b3bf-26224d3f5dda] model deployment ID: []
+2026-04-19 10:10:27.568 [info] ccreq:6d23188f.copilotmd | success | nes-callisto-003 | 282ms | [XtabProvider]
+2026-04-19 10:10:27.742 [info] ccreq:c02ea527.copilotmd | markdown
+2026-04-19 10:10:27.746 [info] ccreq:9ab5e8cd.copilotmd | markdown
+2026-04-19 10:10:28.152 [info] message 0 returned. finish reason: [stop]
+2026-04-19 10:10:28.152 [info] request done: requestId: [b81eb150-8013-4a88-8a1e-027d01fc98ec] model deployment ID: []
+2026-04-19 10:10:28.156 [info] ccreq:3961d52c.copilotmd | success | nes-callisto-003 | 305ms | [XtabProvider]
+2026-04-19 10:10:28.992 [info] ccreq:439811ab.copilotmd | markdown

@@ -1,0 +1,61 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    networks:
+      - openclaw-net
+    volumes:
+      - ollama-models:/root/.ollama
+    ports:
+      - "11434:11434"
+    # GPU pass-through — remove the deploy block if CPU-only
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [ gpu ]
+    restart: unless-stopped
+
+  openclaw-gateway:
+    image: ghcr.io/openclaw/openclaw:latest
+    container_name: openclaw-gateway
+    networks:
+      - openclaw-net
+    ports:
+      - "18789:18789"
+    volumes:
+      - ./openclaw-config:/home/openclaw/config
+      - ./skills:/home/openclaw/config/skills/custom
+      - openclaw-workspace:/root/openclaw/workspace
+    environment:
+      - OPENCLAW_CONFIG_PATH=/home/openclaw/config/openclaw.json
+    env_file:
+      - .env
+    depends_on:
+      - ollama
+      - postgres
+    restart: unless-stopped
+  postgres:
+    image: postgres:16-alpine
+    container_name: job-db
+    networks:
+      - openclaw-net
+    environment:
+      POSTGRES_DB: jobs
+      POSTGRES_USER: scanner
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  ollama-models:
+  openclaw-workspace:
+  pgdata:
+
+
+networks:
+  openclaw-net:
+    driver: bridge

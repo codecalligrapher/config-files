@@ -1,0 +1,22 @@
+{
+    "workbench.colorTheme": "Default High Contrast",
+    "editor.lineNumbers": "relative",
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#00FF00FF",
+        "editor.selectionForeground": "#ff0000",
+    },
+    "editor.fontSize": 13,
+    "editor.formatOnSave": true,
+    "editor.renderLineHighlight": "gutter",
+    "keyboard.dispatch": "keyCode",
+    "editor.fontFamily": "'FiraCode', 'monospace', monospace",
+    "explorer.confirmDelete": false,
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": true,
+        "cursor-workspace": true,
+        "cursor-global": true,
+        "windsurf": true
+    },
+    "chat.mcp.gallery.enabled": true,
+    "notebook.lineNumbers": "on"
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboards</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Code+Pro:wght@400;600&display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #0a0a0f;
+      color: #e2e2e8;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      padding: 24px 12px;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 40px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .grid {
+      display: flex;
+      gap: 12px;
+      max-width: 1000px;
+      margin: 0 auto;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .tier {
+      flex: 1;
+      min-width: 280px;
+      background: #111118;
+      border-radius: 14px;
+      padding: 16px 10px;
+    }
+
+    .tier-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+    }
+
+    .podium {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .podium-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+    }
+
+    .podium-medal {
+      font-size: 28px;
+    }
+
+    .podium-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+      text-align: center;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 2px;
+    }
+
+    .podium-score {
+      font-family: 'Source Code Pro', monospace;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .podium-bar {
+      width: 100%;
+      border-radius: 5px 5px 0 0;
+      margin-top: 4px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      padding: 5px 8px;
+      border-radius: 6px;
+    }
+
+    .row:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .row-rank {
+      width: 22px;
+      font-family: 'Source Code Pro', monospace;
+      font-size: 18px;
+      color: #555;
+      text-align: right;
+      margin-right: 8px;
+    }
+
+    .row-name {
+      flex: 1;
+      font-size: 25px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 200;
+      letter-spacing: 0.3px;
+      color: #ccc;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .row-bar-wrap {
+      width: 80px;
+      margin-right: 6px;
+    }
+
+    .row-bar {
+      height: 4px;
+      border-radius: 2px;
+    }
+
+    .row-score {
+      font-family: 'Source Code Pro', monospace;
+      font-size: 18px;
+      font-weight: 600;
+      width: 32px;
+      text-align: right;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Leaderboards</h1>
+  <div class="grid" id="grid"></div>
+  <script>
+    const tiers = [
+      {
+        name: "Tier 1", color: "#F59E0B", glow: "rgba(245,158,11,0.25)", entries: [
+          ["Brandon Sowdagore", 13.1], ["Anil Ramnarine", 12.6], ["Riaz", 12], ["Aadidev", 12],
+          ["Brandon Harry", 5], ["Vishal", 5], ["Ravi", 5], ["Gerard", 5], ["Becky Jankey", 2],
+          ["Cher Logie", 0], ["Xavier", 0], ["Darran", 0], ["Dillon", 0], ["Michael", 0], ["Saadiya Sowdagore", 0]]
+      },
+      {
+        name: "Tier 2", color: "#8B5CF6", glow: "rgba(139,92,246,0.25)", entries: [
+          ["Venita", 8.3], ["Marisa", 8.1], ["Trisha", 7.1], ["Varoon", 5], ["Mekaael", 3], ["Renata", 2], ["Saara", 1.1],
+          ["Monica", 0], ["Parasram", 0], ["Chris", 0], ["Deneisha", 0], ["Anil", 0],
+          ["Byron", 0], ["Zach", 0], ["Roma", 0], ["Sheldon", 0], ["Siddiq", 0], ["Vash", 0],
+          ["Vikash", 0], ["Kelly", 0], ["Kevon", 0]]
+      },
+      {
+        name: "Tier 3", color: "#10B981", glow: "rgba(16,185,129,0.25)", entries: [
+          ["Laurina", 12.3], ["Feli", 5], ["Nyla", 5], ["Jahnvi", 3.1], ["Nefisa", 0], ["Adeel", 0],
+          ["Afton", 0], ["Mahase", 0], ["Amanda", 0], ["Ambika", 0], ["Angel Jaggernath", 0],
+          ["Cole", 0], ["Darcell", 0], ["Gregg", 0], ["Jibryl", 0], ["Mohan", 0], ["Precious", 0],
+          ["Sameera", 0], ["Shania", 0], ["Annalisa", 0], ["Carissa", 0], ["Jassy", 0],
+          ["Vandanna", 0], ["Vishala", 0], ["Angel", 0]]
+      }
+    ];
+    const medals = ["🥇", "🥈", "🥉"];
+    const grid = document.getElementById("grid");
+
+    tiers.forEach(t => {
+      const max = Math.max(...t.entries.map(e => e[1]), 1);
+      const col = document.createElement("div");
+      col.className = "tier";
+      col.style.border = `1px solid ${t.color}22`;
+      col.style.boxShadow = `0 0 30px ${t.glow}`;
+
+      let html = `<div class="tier-title" style="color:${t.color};border-bottom:2px solid ${t.color}33">${t.name}</div><div class="podium">`;
+      [1, 0, 2].forEach(idx => {
+        const e = t.entries[idx]; const h = [90, 65, 48][idx];
+        html += `<div class="podium-item">
+      <span class="podium-medal">${medals[idx]}</span>
+      <div class="podium-name">${e[0]}</div>
+      <div class="podium-score" style="color:${t.color}">${e[1]}</div>
+      <div class="podium-bar" style="height:${h}px;background:linear-gradient(180deg,${t.color}44,${t.color}11);border-top:2px solid ${t.color}"></div>
+    </div>`;
+      });
+      html += `</div>`;
+
+      t.entries.slice(3).forEach((e, i) => {
+        const w = (e[1] / max) * 100;
+        html += `<div class="row">
+      <span class="row-rank">${i + 4}</span>
+      <span class="row-name">${e[0]}</span>
+      <div class="row-bar-wrap"><div class="row-bar" style="width:${w}%;background:${t.color};opacity:${e[1] === 0 ? 0.15 : 0.8}"></div></div>
+      <span class="row-score" style="color:${e[1] > 0 ? t.color : '#444'}">${e[1]}</span>
+    </div>`;
+      });
+
+      col.innerHTML = html;
+      grid.appendChild(col);
+    });
+  </script>
+</body>
+
+</html>

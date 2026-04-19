@@ -1,0 +1,13 @@
+{
+    "workbench.colorTheme": "Dracula Theme",
+    "editor.lineNumbers": "relative",
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#00FF00FF",
+        "editor.selectionForeground": "#ff0000",
+    },
+    "editor.fontSize": 13,
+    "editor.formatOnSave": true,
+    "editor.renderLineHighlight": "gutter",
+    "keyboard.dispatch": "keyCode",
+    "editor.fontFamily": "'DejaVu Sans Mono', 'monospace', monospace"
+}

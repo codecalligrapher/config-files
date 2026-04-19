@@ -1,0 +1,71 @@
+{
+    "meta": {
+        "lastTouchedVersion": "2026.3.13",
+        "lastTouchedAt": "2026-03-19T17:25:24.008Z"
+    },
+    "auth": {
+        "profiles": {
+            "ollama:manual": {
+                "provider": "ollama",
+                "mode": "token"
+            }
+        }
+    },
+    "models": {
+        "providers": {
+            "ollama": {
+                "baseUrl": "http://ollama:11434",
+                "models": [
+                    {
+                        "id": "qwen3:14b",
+                        "name": "Qwen3 14B",
+                        "contextWindow": 131072
+                    }
+                ]
+            }
+        }
+    },
+    "agents": {
+        "defaults": {
+            "model": {
+                "primary": "ollama/qwen3:14b"
+            },
+            "models": {
+                "ollama/qwen3:14b": {}
+            },
+            "compaction": {
+                "mode": "safeguard"
+            },
+            "maxConcurrent": 4,
+            "subagents": {
+                "maxConcurrent": 8
+            }
+        }
+    },
+    "messages": {
+        "ackReactionScope": "group-mentions"
+    },
+    "commands": {
+        "native": "auto",
+        "nativeSkills": "auto",
+        "restart": true,
+        "ownerDisplay": "raw"
+    },
+    "channels": {
+        "telegram": {
+            "enabled": true,
+            "dmPolicy": "pairing",
+            "botToken": "8547002323:AAG7noAwYh_dMnGQo_Pv3JGpWUTZlBH8rgw",
+            "groupPolicy": "allowlist",
+            "allowFrom": [
+                6737229765
+            ]
+        }
+    },
+    "gateway": {
+        "auth": {
+            "mode": "token",
+            "token": "f5f6d6db05ac8ef519f426c3a239616b12f5932cbf6ba319"
+        }
+    }
+}

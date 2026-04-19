@@ -1,0 +1,95 @@
+2026-04-13 07:17:09.487 [info] Name: Black Formatter
+2026-04-13 07:17:09.487 [info] Module: black
+2026-04-13 07:17:09.487 [info] Default formatter is set to null for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.487 [warning] Black Formatter is NOT set as the default formatter for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.487 [warning] To set Black Formatter as the default formatter, add the following to your settings.json file:
+2026-04-13 07:17:09.487 [warning] 
+"[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+}
+2026-04-13 07:17:09.487 [info] Python extension loading
+2026-04-13 07:17:09.487 [info] Waiting for interpreter from Python extension.
+2026-04-13 07:17:09.635 [info] No interpreter found from setting black-formatter.interpreter
+2026-04-13 07:17:09.635 [info] Getting interpreter from ms-python.python extension for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.635 [info] Python extension loaded
+2026-04-13 07:17:09.734 [info] Interpreter from ms-python.python extension for /home/aadi/projects/f1-finishing-position: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.734 [info] Workspace settings for /home/aadi/projects/f1-finishing-position (client side): {
+    "cwd": "/home/aadi/projects/f1-finishing-position",
+    "workspace": "file:///home/aadi/projects/f1-finishing-position",
+    "args": [],
+    "path": [],
+    "interpreter": [
+        "/home/aadi/.local/bin/python"
+    ],
+    "importStrategy": "useBundled",
+    "showNotifications": "off"
+}
+2026-04-13 07:17:09.734 [info] No interpreter found from setting black-formatter.interpreter
+2026-04-13 07:17:09.734 [info] Getting interpreter from ms-python.python extension for workspace /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.790 [info] Interpreter from ms-python.python extension for /home/aadi/projects/f1-finishing-position: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.790 [info] Workspace settings for /home/aadi/projects/f1-finishing-position (client side): {
+    "cwd": "/home/aadi/projects/f1-finishing-position",
+    "workspace": "file:///home/aadi/projects/f1-finishing-position",
+    "args": [],
+    "path": [],
+    "interpreter": [
+        "/home/aadi/.local/bin/python"
+    ],
+    "importStrategy": "useBundled",
+    "showNotifications": "off"
+}
+2026-04-13 07:17:09.790 [info] Global settings (client side): {
+    "cwd": "/home/aadi",
+    "workspace": "/home/aadi",
+    "args": [],
+    "path": [],
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off"
+}
+2026-04-13 07:17:09.793 [info] Server run command: /home/aadi/.local/bin/python /home/aadi/.vscode/extensions/ms-python.black-formatter-2025.2.0/bundled/tool/lsp_server.py
+2026-04-13 07:17:09.794 [info] Server: Start requested.
+2026-04-13 07:17:10.194 [info] CWD Server: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:10.199 [info] Settings received on server:
+[
+    {
+        "cwd": "/home/aadi/projects/f1-finishing-position",
+        "workspace": "file:///home/aadi/projects/f1-finishing-position",
+        "args": [],
+        "path": [],
+        "interpreter": [
+            "/home/aadi/.local/bin/python"
+        ],
+        "importStrategy": "useBundled",
+        "showNotifications": "off"
+    }
+]
+
+2026-04-13 07:17:10.206 [info] Global settings received on server:
+{
+    "cwd": "/home/aadi",
+    "workspace": "/home/aadi",
+    "args": [],
+    "path": [],
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off"
+}
+
+2026-04-13 07:17:10.215 [info] sys.path used to run Server:
+   /home/aadi/.vscode/extensions/ms-python.black-formatter-2025.2.0/bundled/libs
+   /home/aadi/.vscode/extensions/ms-python.black-formatter-2025.2.0/bundled/tool
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python314.zip
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/lib-dynload
+   /home/aadi/.local/lib/python3.14/site-packages
+   /home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/site-packages
+2026-04-13 07:17:10.217 [info] /home/aadi/.local/bin/python -m black --version
+2026-04-13 07:17:10.219 [info] CWD formatter: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:10.223 [info] Version info for formatter running for /home/aadi/projects/f1-finishing-position:
+black, 25.1.0 (compiled: no)
+Python (CPython) 3.14.3
+
+2026-04-13 07:17:10.230 [info] SUPPORTED black>=22.3.0
+FOUND black==25.1.0
+

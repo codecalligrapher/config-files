@@ -1,0 +1,274 @@
+2026-04-18 11:19:48.053 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-18 11:19:48.053 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-18 11:19:48.053 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-18 11:19:48.053 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-18 11:19:48.083 [info] Logged in as codecalligrapher
+2026-04-18 11:19:48.086 [info] Using the Electron fetcher.
+2026-04-18 11:19:48.675 [info] Got Copilot token for codecalligrapher
+2026-04-18 11:19:48.675 [info] Copilot Chat: 0.38.2, VS Code: 1.110.0
+2026-04-18 11:19:48.808 [info] ConversationFeature: Copilot token already available
+2026-04-18 11:19:48.808 [info] ConversationFeature: Activating contributions
+2026-04-18 11:19:48.808 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-18 11:19:48.815 [info] Registering default platform agent...
+2026-04-18 11:19:48.816 [info] [ChatDebugLogProvider] Registering chat debug log provider
+2026-04-18 11:19:48.817 [info] activationBlocker from 'conversationFeature' took for 34ms
+2026-04-18 11:19:48.821 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-18 11:19:48.838 [info] activationBlocker from 'languageModelAccess' took for 52ms
+2026-04-18 11:19:48.897 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-04-18 11:19:49.018 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-18 11:19:49.018 [info] copilot token sku: free_limited_copilot
+2026-04-18 11:19:49.018 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-18 11:19:49.018 [info] [code-referencing] Public code references are enabled.
+2026-04-18 11:19:49.214 [info] Fetched model metadata in 418ms 3623c5ab-709b-4af2-ba25-c1fd5ba8bc7b
+2026-04-18 11:19:49.215 [info] [CopilotCLI] Cleaned up 1 stale lock file(s).
+2026-04-18 11:19:49.242 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-18 11:19:49.244 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-18 11:19:49.244 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-18 11:19:49.244 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-18 11:19:49.246 [info] Latest entry: ccreq:latest.copilotmd
+2026-04-18 11:19:49.247 [info] ccreq:bf66b2bb.copilotmd | markdown
+2026-04-18 11:19:49.254 [info] [CopilotCLI] MCP server started. Lock file: /home/aadi/.copilot/ide/161720c0-9722-425d-a1f2-c77673cbb67f.lock
+2026-04-18 11:19:49.254 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-lkySmz/mcp.sock#%2Fmcp
+2026-04-18 11:27:49.578 [info] [fetchCompletions] Request be1f4cad-c1e3-4a5a-bf1d-fb232294cdae at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 592.8052880000323ms
+2026-04-18 11:27:50.168 [info] [fetchCompletions] Request 2ecb9394-736b-468c-ab3b-769b82b1e99b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 291.1341189999948ms
+2026-04-18 11:27:50.228 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-18 11:27:50.235 [info] ccreq:17d4c38b.copilotmd | markdown
+2026-04-18 11:28:26.511 [info] ccreq:bd3516bd.copilotmd | markdown
+2026-04-18 11:28:26.786 [info] ccreq:927dc96a.copilotmd | markdown
+2026-04-18 11:28:26.815 [info] ccreq:49de11c5.copilotmd | markdown
+2026-04-18 11:28:27.002 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:27.002 [info] request done: requestId: [b1c33326-7ef8-4a30-90de-987861712682] model deployment ID: []
+2026-04-18 11:28:27.045 [info] ccreq:e0ea576f.copilotmd | markdown
+2026-04-18 11:28:27.171 [info] ccreq:d5cb1473.copilotmd | success | nes-callisto-003 | 557ms | [XtabProvider]
+2026-04-18 11:28:27.174 [info] ccreq:8ff535c2.copilotmd | markdown
+2026-04-18 11:28:27.557 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:27.558 [info] request done: requestId: [fe36ec01-e0e6-49c6-bbc1-0704d75f6293] model deployment ID: []
+2026-04-18 11:28:27.559 [info] ccreq:739065ce.copilotmd | success | nes-callisto-003 | 286ms | [XtabProvider]
+2026-04-18 11:28:28.267 [info] ccreq:586490cf.copilotmd | markdown
+2026-04-18 11:28:34.915 [info] ccreq:a2fb3150.copilotmd | markdown
+2026-04-18 11:28:34.940 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:34.940 [info] request done: requestId: [386d3ffd-c6e0-44e8-ad27-1f7a14482633] model deployment ID: []
+2026-04-18 11:28:34.941 [info] ccreq:5c509cc5.copilotmd | success | nes-callisto-003 | 371ms | [XtabProvider]
+2026-04-18 11:28:35.063 [info] ccreq:6a1e29f8.copilotmd | markdown
+2026-04-18 11:28:35.066 [info] ccreq:3bef69e9.copilotmd | markdown
+2026-04-18 11:28:35.181 [info] ccreq:3097b78a.copilotmd | markdown
+2026-04-18 11:28:35.185 [info] ccreq:99e09412.copilotmd | markdown
+2026-04-18 11:28:35.301 [info] ccreq:da4f4617.copilotmd | markdown
+2026-04-18 11:28:35.322 [info] ccreq:69d1577d.copilotmd | markdown
+2026-04-18 11:28:35.780 [info] ccreq:4ccf1222.copilotmd | markdown
+2026-04-18 11:28:36.159 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:36.159 [info] request done: requestId: [f6d48742-49f7-47e7-b8bc-850c5374d639] model deployment ID: []
+2026-04-18 11:28:36.161 [info] ccreq:df597e23.copilotmd | success | nes-callisto-003 | 278ms | [XtabProvider]
+2026-04-18 11:28:36.871 [info] ccreq:22690f4e.copilotmd | markdown
+2026-04-18 11:28:39.697 [info] ccreq:33f3a2f4.copilotmd | markdown
+2026-04-18 11:28:40.133 [info] ccreq:5bbd0155.copilotmd | markdown
+2026-04-18 11:28:40.139 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:40.140 [info] request done: requestId: [62ea3a79-6d42-4d91-842b-0978f215e7e2] model deployment ID: []
+2026-04-18 11:28:40.141 [info] ccreq:41a060fe.copilotmd | success | nes-callisto-003 | 342ms | [XtabProvider]
+2026-04-18 11:28:40.555 [info] ccreq:10901d0c.copilotmd | markdown
+2026-04-18 11:28:40.974 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:40.975 [info] request done: requestId: [2e5a7976-735c-468c-b162-a5b218ab9bb6] model deployment ID: []
+2026-04-18 11:28:40.976 [info] ccreq:9dea13a9.copilotmd | success | nes-callisto-003 | 320ms | [XtabProvider]
+2026-04-18 11:28:41.656 [info] ccreq:51f881b7.copilotmd | markdown
+2026-04-18 11:28:47.494 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:47.494 [info] request done: requestId: [07b20259-ac1c-4299-8ca0-0180b2bfc84e] model deployment ID: []
+2026-04-18 11:28:47.495 [info] ccreq:5256ba4a.copilotmd | success | nes-callisto-003 | 301ms | [XtabProvider]
+2026-04-18 11:28:47.772 [info] ccreq:2b9d26a7.copilotmd | markdown
+2026-04-18 11:28:48.325 [info] ccreq:09f21d27.copilotmd | markdown
+2026-04-18 11:28:48.340 [info] ccreq:410fdeed.copilotmd | markdown
+2026-04-18 11:28:48.652 [info] ccreq:56e71ad9.copilotmd | markdown
+2026-04-18 11:28:48.876 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:48.877 [info] request done: requestId: [8eb6c5ab-9cc4-4401-8566-ea2eae9c3e32] model deployment ID: []
+2026-04-18 11:28:48.878 [info] ccreq:cbf539fb.copilotmd | success | nes-callisto-003 | 436ms | [XtabProvider]
+2026-04-18 11:28:49.275 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:49.276 [info] request done: requestId: [fdc7e427-c824-4dc0-abff-96eba46c6a2e] model deployment ID: []
+2026-04-18 11:28:49.277 [info] ccreq:4e57152d.copilotmd | success | nes-callisto-003 | 296ms | [XtabProvider]
+2026-04-18 11:28:49.891 [info] ccreq:f08d5efa.copilotmd | markdown
+2026-04-18 11:28:55.268 [info] ccreq:ffcb57bd.copilotmd | markdown
+2026-04-18 11:28:55.269 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:55.269 [info] request done: requestId: [235e4fce-e151-44fa-be46-d11095a72c00] model deployment ID: []
+2026-04-18 11:28:55.270 [info] ccreq:f308e8e8.copilotmd | success | nes-callisto-003 | 400ms | [XtabProvider]
+2026-04-18 11:28:55.888 [info] ccreq:858ba0dd.copilotmd | markdown
+2026-04-18 11:28:55.889 [info] ccreq:d67d33f1.copilotmd | markdown
+2026-04-18 11:28:55.998 [info] ccreq:93063ebc.copilotmd | markdown
+2026-04-18 11:28:56.000 [info] ccreq:91252065.copilotmd | markdown
+2026-04-18 11:28:56.018 [info] ccreq:5730c42d.copilotmd | markdown
+2026-04-18 11:28:56.169 [info] ccreq:b8d1e671.copilotmd | markdown
+2026-04-18 11:28:56.569 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:28:56.569 [info] request done: requestId: [442cf711-f95c-4318-9ccd-cc8664c2fa00] model deployment ID: []
+2026-04-18 11:28:56.570 [info] ccreq:89b3c418.copilotmd | success | nes-callisto-003 | 301ms | [XtabProvider]
+2026-04-18 11:28:57.224 [info] ccreq:e8fe10b1.copilotmd | markdown
+2026-04-18 11:29:04.636 [info] ccreq:77902724.copilotmd | markdown
+2026-04-18 11:29:04.644 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:04.645 [info] request done: requestId: [dbf2c54d-4381-4c4a-b6fb-adcfe0725eea] model deployment ID: []
+2026-04-18 11:29:04.645 [info] ccreq:a0185113.copilotmd | success | nes-callisto-003 | 423ms | [XtabProvider]
+2026-04-18 11:29:04.982 [info] ccreq:550bbbe7.copilotmd | markdown
+2026-04-18 11:29:05.105 [info] ccreq:2be19f86.copilotmd | markdown
+2026-04-18 11:29:05.530 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:05.531 [info] request done: requestId: [b265fba6-c5b4-4205-b74e-a8918a246e92] model deployment ID: []
+2026-04-18 11:29:05.533 [info] ccreq:2f4e058e.copilotmd | success | nes-callisto-003 | 448ms | [XtabProvider]
+2026-04-18 11:29:05.945 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:05.947 [info] request done: requestId: [a1d10dc1-666f-466b-8b71-6f68d3c33d0c] model deployment ID: []
+2026-04-18 11:29:05.948 [info] ccreq:f150db73.copilotmd | success | nes-callisto-003 | 311ms | [XtabProvider]
+2026-04-18 11:29:06.109 [info] ccreq:e6a3490f.copilotmd | markdown
+2026-04-18 11:29:14.605 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:14.605 [info] request done: requestId: [6e2930da-0f91-46df-b870-3a54baceb505] model deployment ID: []
+2026-04-18 11:29:14.608 [info] ccreq:0079b9cd.copilotmd | success | nes-callisto-003 | 300ms | [XtabProvider]
+2026-04-18 11:29:14.610 [info] ccreq:8231d29d.copilotmd | markdown
+2026-04-18 11:29:25.828 [info] ccreq:f762a629.copilotmd | markdown
+2026-04-18 11:29:25.976 [info] ccreq:ae29095f.copilotmd | markdown
+2026-04-18 11:29:26.365 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:26.367 [info] request done: requestId: [c470e1e1-529f-4099-ad63-390b05f138d3] model deployment ID: []
+2026-04-18 11:29:26.368 [info] ccreq:8bd3519e.copilotmd | success | nes-callisto-003 | 438ms | [XtabProvider]
+2026-04-18 11:29:26.781 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:26.782 [info] request done: requestId: [be5d18f8-9f65-4ef1-9d0e-c4b41ac898b3] model deployment ID: []
+2026-04-18 11:29:26.783 [info] ccreq:920473c6.copilotmd | success | nes-callisto-003 | 312ms | [XtabProvider]
+2026-04-18 11:29:27.135 [info] ccreq:9e5ce521.copilotmd | markdown
+2026-04-18 11:29:31.265 [info] ccreq:b4da1153.copilotmd | markdown
+2026-04-18 11:29:31.294 [info] ccreq:37cae3e6.copilotmd | markdown
+2026-04-18 11:29:31.497 [info] ccreq:0ce8ed02.copilotmd | markdown
+2026-04-18 11:29:31.553 [info] ccreq:72eceeb8.copilotmd | markdown
+2026-04-18 11:29:32.086 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:32.087 [info] request done: requestId: [9cb57af6-c7d7-4e5b-b58a-e6a42c21b205] model deployment ID: []
+2026-04-18 11:29:32.089 [info] ccreq:1309df76.copilotmd | success | nes-callisto-003 | 387ms | [XtabProvider]
+2026-04-18 11:29:32.787 [info] ccreq:588c1071.copilotmd | markdown
+2026-04-18 11:29:42.652 [info] ccreq:5f1a1f6b.copilotmd | markdown
+2026-04-18 11:29:43.120 [info] ccreq:31d603bb.copilotmd | markdown
+2026-04-18 11:29:43.125 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:43.126 [info] request done: requestId: [54613e41-0d74-4af8-b1dc-ae220277e10c] model deployment ID: []
+2026-04-18 11:29:43.127 [info] ccreq:a876593c.copilotmd | success | nes-callisto-003 | 372ms | [XtabProvider]
+2026-04-18 11:29:43.140 [info] ccreq:067c658d.copilotmd | markdown
+2026-04-18 11:29:43.581 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:43.582 [info] request done: requestId: [fad90fc9-3bf2-4cab-aabd-6632ddd2b661] model deployment ID: []
+2026-04-18 11:29:43.583 [info] ccreq:9f6fe2d7.copilotmd | markdown
+2026-04-18 11:29:43.583 [info] ccreq:f3a05b35.copilotmd | success | nes-callisto-003 | 341ms | [XtabProvider]
+2026-04-18 11:29:43.860 [info] ccreq:d0c50996.copilotmd | markdown
+2026-04-18 11:29:44.262 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:44.262 [info] request done: requestId: [1e51cda0-ffc4-438f-8df6-f055f96b8c7e] model deployment ID: []
+2026-04-18 11:29:44.267 [info] ccreq:b7be9114.copilotmd | success | nes-callisto-003 | 305ms | [XtabProvider]
+2026-04-18 11:29:44.808 [info] ccreq:87e4704f.copilotmd | markdown
+2026-04-18 11:29:48.964 [info] ccreq:f0af0ae4.copilotmd | markdown
+2026-04-18 11:29:49.618 [info] ccreq:4096a1e9.copilotmd | markdown
+2026-04-18 11:29:49.628 [info] ccreq:f3208a0d.copilotmd | markdown
+2026-04-18 11:29:49.754 [info] ccreq:d5254cc9.copilotmd | markdown
+2026-04-18 11:29:49.770 [info] ccreq:d62e8ed5.copilotmd | markdown
+2026-04-18 11:29:50.072 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:50.073 [info] request done: requestId: [73836b60-2576-447c-a2ac-dd2801fc25a8] model deployment ID: []
+2026-04-18 11:29:50.073 [info] ccreq:b77c0ca1.copilotmd | success | nes-callisto-003 | 343ms | [XtabProvider]
+2026-04-18 11:29:50.074 [info] ccreq:70ccd749.copilotmd | markdown
+2026-04-18 11:29:53.916 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:53.916 [info] request done: requestId: [93a93aa5-e261-4007-910a-9f196654482d] model deployment ID: []
+2026-04-18 11:29:53.917 [info] ccreq:6bf39350.copilotmd | success | nes-callisto-003 | 299ms | [XtabProvider]
+2026-04-18 11:29:54.140 [info] ccreq:0dea0050.copilotmd | markdown
+2026-04-18 11:29:55.390 [info] ccreq:4999117a.copilotmd | markdown
+2026-04-18 11:29:56.676 [info] ccreq:574bef2a.copilotmd | markdown
+2026-04-18 11:29:57.077 [info] ccreq:4695e49d.copilotmd | markdown
+2026-04-18 11:29:57.124 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:57.124 [info] request done: requestId: [d37df24d-0ac1-4152-b5f0-8d43a782386b] model deployment ID: []
+2026-04-18 11:29:57.125 [info] ccreq:87b59a43.copilotmd | success | nes-callisto-003 | 348ms | [XtabProvider]
+2026-04-18 11:29:57.127 [info] ccreq:fc0e06c9.copilotmd | markdown
+2026-04-18 11:29:57.538 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:29:57.538 [info] request done: requestId: [0fcf9241-7765-4923-9123-e81536f2b698] model deployment ID: []
+2026-04-18 11:29:57.539 [info] ccreq:87b7fc4a.copilotmd | success | nes-callisto-003 | 312ms | [XtabProvider]
+2026-04-18 11:29:58.091 [info] ccreq:ddd0b193.copilotmd | markdown
+2026-04-18 11:30:04.815 [info] ccreq:7584c826.copilotmd | markdown
+2026-04-18 11:30:06.708 [info] ccreq:c95c5d07.copilotmd | markdown
+2026-04-18 11:30:06.717 [info] ccreq:98655013.copilotmd | markdown
+2026-04-18 11:30:07.340 [info] ccreq:1ac92ae5.copilotmd | markdown
+2026-04-18 11:30:07.341 [info] ccreq:ecb63517.copilotmd | markdown
+2026-04-18 11:30:07.936 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:30:07.936 [info] request done: requestId: [1136dd5f-a916-4bca-83e5-6b9f01601a26] model deployment ID: []
+2026-04-18 11:30:07.937 [info] ccreq:6a691564.copilotmd | success | nes-callisto-003 | 495ms | [XtabProvider]
+2026-04-18 11:30:08.441 [info] ccreq:334d619a.copilotmd | markdown
+2026-04-18 11:30:11.874 [info] ccreq:5122cc35.copilotmd | markdown
+2026-04-18 11:30:11.974 [info] ccreq:95778947.copilotmd | markdown
+2026-04-18 11:30:11.981 [info] ccreq:ade20caa.copilotmd | markdown
+2026-04-18 11:30:12.426 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:30:12.426 [info] request done: requestId: [c2d80c0c-3b96-4ee9-93de-9f852717f575] model deployment ID: []
+2026-04-18 11:30:12.427 [info] ccreq:1490e87c.copilotmd | success | nes-callisto-003 | 346ms | [XtabProvider]
+2026-04-18 11:30:12.618 [info] ccreq:597e1d12.copilotmd | markdown
+2026-04-18 11:30:13.457 [info] ccreq:119fb471.copilotmd | markdown
+2026-04-18 11:30:13.461 [info] ccreq:c1c90295.copilotmd | markdown
+2026-04-18 11:30:13.542 [info] ccreq:00fa21c9.copilotmd | markdown
+2026-04-18 11:30:13.987 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:30:13.987 [info] request done: requestId: [eba8bfd6-523d-4cf6-8f7a-7f50ec56a912] model deployment ID: []
+2026-04-18 11:30:13.988 [info] ccreq:d2810668.copilotmd | success | nes-callisto-003 | 343ms | [XtabProvider]
+2026-04-18 11:30:14.471 [info] ccreq:4f94c4de.copilotmd | markdown
+2026-04-18 11:31:42.956 [info] ccreq:1d21e654.copilotmd | markdown
+2026-04-18 11:31:43.036 [info] ccreq:9f431a29.copilotmd | markdown
+2026-04-18 11:31:43.117 [info] ccreq:d07152e6.copilotmd | markdown
+2026-04-18 11:31:43.202 [info] ccreq:32b7a5c2.copilotmd | markdown
+2026-04-18 11:31:43.682 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:31:43.682 [info] request done: requestId: [645f3ae1-64f6-4690-a645-9b4f041f7d97] model deployment ID: []
+2026-04-18 11:31:43.851 [info] [fetchCompletions] Request c22a034e-3275-4b3d-b6b3-18a76ea33416 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 311.7076090000337ms
+2026-04-18 11:31:43.860 [info] ccreq:bb4ec3fe.copilotmd | success | nes-callisto-003 | 551ms | [XtabProvider]
+2026-04-18 11:31:43.864 [info] ccreq:38a2b204.copilotmd | markdown
+2026-04-18 11:31:44.154 [info] [fetchCompletions] Request 51b8634c-a776-44ee-ab11-cc5f8a053f1c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 227.57483900000807ms
+2026-04-18 11:31:44.241 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-18 11:31:44.249 [info] ccreq:abacd46e.copilotmd | markdown
+2026-04-18 11:31:44.272 [info] ccreq:39081393.copilotmd | markdown
+2026-04-18 11:31:44.370 [info] ccreq:0ce4a140.copilotmd | markdown
+2026-04-18 11:31:44.469 [info] ccreq:1d1e5354.copilotmd | markdown
+2026-04-18 11:31:44.529 [info] [fetchCompletions] Request 1a9db174-b1fd-4114-af52-0ed899cd93af at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 237.42983099992853ms
+2026-04-18 11:31:44.560 [info] ccreq:b57af2d9.copilotmd | markdown
+2026-04-18 11:31:44.594 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-18 11:31:44.639 [info] ccreq:f9e1d258.copilotmd | markdown
+2026-04-18 11:31:50.669 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:31:50.669 [info] request done: requestId: [f14fca9b-1d8a-4364-bb5e-203e2b89a98e] model deployment ID: []
+2026-04-18 11:31:50.671 [info] ccreq:0ec1d7ff.copilotmd | success | nes-callisto-003 | 294ms | [XtabProvider]
+2026-04-18 11:31:51.197 [info] ccreq:a032f53a.copilotmd | markdown
+2026-04-18 11:31:51.203 [info] ccreq:e74b8f6d.copilotmd | markdown
+2026-04-18 11:31:51.309 [info] ccreq:8ca02211.copilotmd | markdown
+2026-04-18 11:31:51.638 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:31:51.639 [info] request done: requestId: [6d108cad-c740-4ef6-87a5-2155f1c45b63] model deployment ID: []
+2026-04-18 11:31:51.640 [info] ccreq:3c62bb71.copilotmd | success | nes-callisto-003 | 334ms | [XtabProvider]
+2026-04-18 11:31:51.643 [info] ccreq:b00d8ee5.copilotmd | markdown
+2026-04-18 11:31:51.898 [info] ccreq:e5d280db.copilotmd | markdown
+2026-04-18 11:31:51.926 [info] ccreq:77bd1051.copilotmd | markdown
+2026-04-18 11:31:52.205 [info] ccreq:51bb348c.copilotmd | markdown
+2026-04-18 11:31:52.625 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:31:52.625 [info] request done: requestId: [d13f5a46-7c10-465b-8c65-96ff3c16f729] model deployment ID: []
+2026-04-18 11:31:52.628 [info] ccreq:a0556a8a.copilotmd | success | nes-callisto-003 | 310ms | [XtabProvider]
+2026-04-18 11:31:53.217 [info] ccreq:12a47703.copilotmd | markdown
+2026-04-18 11:31:56.518 [info] ccreq:939860bd.copilotmd | markdown
+2026-04-18 11:31:56.521 [info] ccreq:3e5fec95.copilotmd | markdown
+2026-04-18 11:31:56.606 [info] ccreq:2b994cc2.copilotmd | markdown
+2026-04-18 11:31:56.623 [info] ccreq:7a35ec04.copilotmd | markdown
+2026-04-18 11:32:40.926 [info] ccreq:a352eabb.copilotmd | markdown
+2026-04-18 11:32:41.053 [info] ccreq:a443c95b.copilotmd | markdown
+2026-04-18 11:32:41.189 [info] ccreq:281127ed.copilotmd | markdown
+2026-04-18 11:32:41.330 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:32:41.330 [info] request done: requestId: [2a29f9ff-12c0-467c-9700-66ee36953eae] model deployment ID: []
+2026-04-18 11:32:41.462 [info] ccreq:860d5000.copilotmd | success | nes-callisto-003 | 429ms | [XtabProvider]
+2026-04-18 11:32:41.470 [info] ccreq:9a97c7d9.copilotmd | markdown
+2026-04-18 11:32:41.470 [info] ccreq:da8f5b71.copilotmd | markdown
+2026-04-18 11:32:41.769 [info] ccreq:b388f383.copilotmd | markdown
+2026-04-18 11:32:41.863 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:32:41.864 [info] request done: requestId: [f67122ea-b6a0-4253-a133-2c773847dc51] model deployment ID: []
+2026-04-18 11:32:41.867 [info] ccreq:8a0a68d6.copilotmd | success | nes-callisto-003 | 294ms | [XtabProvider]
+2026-04-18 11:32:41.871 [info] ccreq:ab213385.copilotmd | markdown
+2026-04-18 11:32:42.159 [info] ccreq:2115a492.copilotmd | markdown
+2026-04-18 11:32:42.192 [info] ccreq:2bf4d564.copilotmd | markdown
+2026-04-18 11:32:42.207 [info] ccreq:5d19e9d5.copilotmd | markdown
+2026-04-18 11:32:42.297 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:32:42.298 [info] request done: requestId: [a7e4bd8c-5472-453d-b213-4acddca2ce8b] model deployment ID: []
+2026-04-18 11:32:42.299 [info] ccreq:75219db9.copilotmd | success | nes-callisto-003 | 329ms | [XtabProvider]
+2026-04-18 11:32:42.303 [info] ccreq:c125c3c4.copilotmd | markdown
+2026-04-18 11:32:42.362 [info] ccreq:228b80b3.copilotmd | markdown
+2026-04-18 11:32:42.776 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:32:42.776 [info] request done: requestId: [887d0f18-9b14-49d7-89c2-1caacb1869b9] model deployment ID: []
+2026-04-18 11:32:42.786 [info] ccreq:0c29732f.copilotmd | success | nes-callisto-003 | 314ms | [XtabProvider]
+2026-04-18 11:32:43.610 [info] ccreq:05c93767.copilotmd | markdown
+2026-04-18 11:32:52.874 [info] ccreq:9ff6827d.copilotmd | markdown
+2026-04-18 11:32:52.880 [info] ccreq:b4694f03.copilotmd | markdown
+2026-04-18 11:32:53.001 [info] ccreq:d1c63f94.copilotmd | markdown
+2026-04-18 11:32:53.022 [info] ccreq:faf337a7.copilotmd | markdown
+2026-04-18 11:32:53.308 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:32:53.309 [info] request done: requestId: [42bd7765-8ebc-4b2d-ad14-8b11a6183dfa] model deployment ID: []
+2026-04-18 11:32:53.310 [info] ccreq:a6a0f5db.copilotmd | success | nes-callisto-003 | 324ms | [XtabProvider]
+2026-04-18 11:32:53.315 [info] ccreq:53c75d2d.copilotmd | markdown
+2026-04-18 11:32:54.076 [info] ccreq:b5667438.copilotmd | markdown
+2026-04-18 11:32:54.505 [info] message 0 returned. finish reason: [stop]
+2026-04-18 11:32:54.505 [info] request done: requestId: [a225a561-914d-4734-8bf3-81278ea5a4b5] model deployment ID: []
+2026-04-18 11:32:54.508 [info] ccreq:b1172ffc.copilotmd | success | nes-callisto-003 | 320ms | [XtabProvider]
+2026-04-18 11:32:55.079 [info] ccreq:7a44f113.copilotmd | markdown

@@ -1,0 +1,37 @@
+2026-04-19 10:10:08.924 [info] Started local extension host with pid 167250.
+2026-04-19 10:10:09.068 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-19 10:10:09.188 [info] [Continue.continue]: Command `continue.focusContinueInput` already registered by Continue - open-source AI code agent (Continue.continue)
+2026-04-19 10:10:09.216 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-19 10:10:09.601 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-19 10:10:09.944 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-19 10:10:10.307 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-19 10:10:10.544 [error] [Extension Host] (node:167250) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-04-19 10:10:10.545 [error] [Extension Host] (node:167250) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-04-19 10:10:11.594 [info] [perf] Render performance baseline is 15ms
+2026-04-19 10:10:14.250 [warning] Authentication provider continue was not declared in the Extension Manifest.
+2026-04-19 10:10:14.273 [error] [Extension Host] Failed to register Continue config.yaml schema, most likely, YAML extension is not installed CodeExpectedError: Unable to write to User Settings because yaml.schemas is not a registered configuration.
+    at NUe.toConfigurationEditingError (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:7060)
+    at NUe.validate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:9830)
+    at NUe.doWriteConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3453)
+    at Object.factory (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3309)
+    at $m.consume (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:77057)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76876
+    at new Promise (<anonymous>)
+    at $m.queue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76800)
+    at NUe.writeConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3278)
+    at v3t.writeConfigurationValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:59980)
+    at async Promise.all (index 0)
+    at async Object.a [as settled] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:84177)
+    at async v3t.updateValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:43072)
+2026-04-19 10:10:27.349 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-19 10:10:27.352 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-19 10:10:28.110 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-19 10:10:28.111 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-19 10:10:29.184 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-19 10:10:30.788 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-19 10:10:35.788 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-19 10:10:38.275 [info] Auto updating outdated extensions. github.copilot-chat
+2026-04-19 10:10:39.851 [error] Cannot read the extension from /home/aadi/.vscode/extensions/github.copilot-chat-0.44.1: ScanningExtension: Cannot read the extension from /home/aadi/.vscode/extensions/github.copilot-chat-0.44.1
+    at fc.scanLocalExtension (file:///usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:450:90022)
+2026-04-19 10:11:17.673 [error] [Extension Host] Document /home/aadi/.config/.gitignore not found in AST tracker

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboards</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Code+Pro:wght@400;600&display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #0a0a0f;
+      color: #e2e2e8;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      padding: 24px 12px;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .grid {
+      display: flex;
+      gap: 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .tier {
+      flex: 1;
+      min-width: 320px;
+      background: #111118;
+      border-radius: 14px;
+      padding: 18px 14px;
+    }
+
+    .tier-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+    }
+
+    .podium {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .podium-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+    }
+
+    .podium-medal {
+      font-size: 28px;
+    }
+
+    .podium-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 25px;
+      font-weight: 600;
+      text-align: center;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 2px;
+    }
+
+    .podium-score {
+      font-family: 'Source Code Pro', monospace;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .podium-bar {
+      width: 100%;
+      border-radius: 5px 5px 0 0;
+      margin-top: 4px;
+    }
+
+    .podium-delta {
+      font-size: 11px;
+      margin-top: 2px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .row:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .row-rank {
+      width: 24px;
+      font-family: 'Source Code Pro', monospace;
+      font-size: 11px;
+      color: #555;
+      text-align: right;
+      margin-right: 8px;
+    }
+
+    .row-delta {
+      width: 18px;
+      font-size: 12px;
+      text-align: center;
+      margin-right: 6px;
+    }
+
+    .row-name {
+      flex: 1;
+      font-size: 22px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      color: #ccc;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .row-bar-wrap {
+      width: 80px;
+      margin-right: 8px;
+    }
+
+    .row-bar {
+      height: 4px;
+      border-radius: 2px;
+    }
+
+    .row-score {
+      font-family: 'Source Code Pro', monospace;
+      font-size: 18px;
+      font-weight: 600;
+      width: 36px;
+      text-align: right;
+    }
+
+    .up {
+      color: #22c55e;
+    }
+
+    .down {
+      color: #ef4444;
+    }
+
+    .same {
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Leaderboards</h1>
+  <div class="grid" id="grid"></div>
+  <script>
+    // delta: 1 = up (green ▲), -1 = down (red ▼), 0 = no change (grey ―)
+    const tiers = [
+      {
+        name: "Tier 1", color: "#F59E0B", glow: "rgba(245,158,11,0.25)", entries: [
+
+          ["Anil Ramnarine", 75.9, 0], ["Becky Jankey", 60.2, 1], ["Riaz", 54.1, -1], ["Brandon Sowdagore", 41.8, 1], ["Brandon Harry", 41.1, -1],
+          ["Darran", 39.2, 0], ["Ravi", 36.2, 0], ["Vishal", 35.6, 0], ["Aadidev", 24, 0], ["Xavier", 12, 0],
+          ["Dillon", 9, 0], ["Gerard", 6.5, 0], ["Cher Logie", 0, 0], ["Michael", 0, 0], ["Saadiya Sowdagore", 0, 0]
+
+        ]
+
+
+
+      },
+      {
+        name: "Tier 2", color: "#8B5CF6", glow: "rgba(139,92,246,0.25)", entries: [
+          ["Trisha", 44.9, 0], ["Marisa", 43.6, 0], ["Varoon", 37.5, 1], ["Roma", 36.9, -1], ["Saara", 31.2, -1],
+          ["Deneisha", 26, 1], ["Venita", 21.1, -1], ["Mekaael", 13.2, 0], ["Vash", 8.1, 0], ["Chris", 5.2, 1],
+          ["Renata", 5, -1], ["Vikash", 2.2, -1], ["Monica", 0, -1], ["Parasram", 0, -1], ["Anil", 0, 0],
+          ["Byron", 0, 0], ["Zach", 0, 0], ["Sheldon", 0, 0], ["Siddiq", 0, 0], ["Kelly", 0, 0],
+          ["Kevon", 0, 0]
+
+        ]
+      },
+      {
+        name: "Tier 3", color: "#10B981", glow: "rgba(16,185,129,0.25)", entries: [
+
+
+          ["Afton", 22.5, 0], ["Nyla", 17.5, 0], ["Laurina", 12.3, 0], ["Sameera", 9, 0], ["Feli", 5, 0],
+          ["Jahnvi", 3.1, 0], ["Angel Jaggernath", 2.5, 1], ["Nefisa", 0, 0], ["Adeel", 0, 0], ["Mahase", 0, 0],
+          ["Amanda", 0, 0], ["Ambika", 0, 0], ["Cole", 0, 1], ["Darcell", 0, 1], ["Gregg", 0, 1],
+          ["Jibryl", 0, 1], ["Mohan", 0, 1], ["Precious", 0, 1], ["Shania", 0, 1], ["Annalisa", 0, 1],
+          ["Carissa", 0, 1], ["Jassy", 0, 1], ["Vandanna", 0, 1], ["Vishala", 0, 1]
+        ]
+      }
+    ];
+
+    const medals = ["🥇", "🥈", "🥉"];
+    const grid = document.getElementById("grid");
+
+    function deltaHTML(d) {
+      if (d > 0) return '<span class="up">▲</span>';
+      if (d < 0) return '<span class="down">▼</span>';
+      return '<span class="same">―</span>';
+    }
+
+    tiers.forEach(t => {
+      const max = Math.max(...t.entries.map(e => e[1]), 1);
+      const col = document.createElement("div");
+      col.className = "tier";
+      col.style.border = `1px solid ${t.color}22`;
+      col.style.boxShadow = `0 0 30px ${t.glow}`;
+
+      let html = `<div class="tier-title" style="color:${t.color};border-bottom:2px solid ${t.color}33">${t.name}</div><div class="podium">`;
+      [1, 0, 2].forEach(idx => {
+        const e = t.entries[idx]; const h = [90, 65, 48][idx];
+        html += `<div class="podium-item">
+      <span class="podium-medal">${medals[idx]}</span>
+      <div class="podium-name">${e[0]}</div>
+      <div class="podium-score" style="color:${t.color}">${e[1]}</div>
+      <div class="podium-delta">${deltaHTML(e[2])}</div>
+      <div class="podium-bar" style="height:${h}px;background:linear-gradient(180deg,${t.color}44,${t.color}11);border-top:2px solid ${t.color}"></div>
+    </div>`;
+      });
+      html += `</div>`;
+
+      t.entries.slice(3).forEach((e, i) => {
+        const w = (e[1] / max) * 100;
+        html += `<div class="row">
+      <span class="row-rank">${i + 4}</span>
+      <span class="row-delta">${deltaHTML(e[2])}</span>
+      <span class="row-name">${e[0]}</span>
+      <div class="row-bar-wrap"><div class="row-bar" style="width:${w}%;background:${t.color};opacity:${e[1] === 0 ? 0.15 : 0.8}"></div></div>
+      <span class="row-score" style="color:${e[1] > 0 ? t.color : '#444'}">${e[1]}</span>
+    </div>`;
+      });
+
+      col.innerHTML = html;
+      grid.appendChild(col);
+    });
+  </script>
+</body>
+
+</html>

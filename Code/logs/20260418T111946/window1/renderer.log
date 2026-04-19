@@ -1,0 +1,137 @@
+2026-04-18 11:19:46.782 [info] Started local extension host with pid 6679.
+2026-04-18 11:19:46.867 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:19:46.924 [info] [Continue.continue]: Command `continue.focusContinueInput` already registered by Continue - open-source AI code agent (Continue.continue)
+2026-04-18 11:19:46.939 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-18 11:19:47.233 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-18 11:19:47.640 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-18 11:19:47.765 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-18 11:19:47.816 [error] [Extension Host] (node:6679) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-04-18 11:19:47.816 [error] [Extension Host] (node:6679) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-04-18 11:19:49.384 [info] [perf] Render performance baseline is 10ms
+2026-04-18 11:19:49.725 [warning] Authentication provider continue was not declared in the Extension Manifest.
+2026-04-18 11:19:49.794 [error] [Extension Host] Failed to register Continue config.yaml schema, most likely, YAML extension is not installed CodeExpectedError: Unable to write to User Settings because yaml.schemas is not a registered configuration.
+    at NUe.toConfigurationEditingError (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:7060)
+    at NUe.validate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:9830)
+    at NUe.doWriteConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3453)
+    at Object.factory (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3309)
+    at $m.consume (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:77057)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76876
+    at new Promise (<anonymous>)
+    at $m.queue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76800)
+    at NUe.writeConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3278)
+    at v3t.writeConfigurationValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:59980)
+    at async Promise.all (index 0)
+    at async Object.a [as settled] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:84177)
+    at async v3t.updateValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:43072)
+2026-04-18 11:19:49.970 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 11:19:50.302 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 11:19:50.511 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 11:19:51.985 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 11:24:11.987 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 11:24:12.061 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 11:24:12.069 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 11:26:53.922 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:39.690 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.011 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.063 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.063 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.105 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.110 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.164 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.164 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.227 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.517 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.808 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.931 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:47.931 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:27:50.065 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:27:50.067 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 11:28:11.255 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:20.432 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:21.976 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:25.118 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:27.443 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:28:27.444 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 11:28:34.469 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:34.963 [error] Make sure the ref is set before accessing the element. Maybe wrong initialization order?: Error: Make sure the ref is set before accessing the element. Maybe wrong initialization order?
+    at c.get (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:411:23556)
+    at ez.triggerAnimation (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:903:119234)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:903:121613
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:24912
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:24813
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:24723
+    at aW._runFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:9361)
+    at aW._run (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:6694)
+    at aW.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:7325)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at cN.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:109927)
+    at gM.set (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:2882)
+    at new mCe (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:903:121050)
+    at a._createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1834:1997)
+    at a.createInstance (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1834:1437)
+    at Nv._computeFn (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:910:848)
+    at Nv._recompute (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:12496)
+    at Nv.get (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:11830)
+    at Nv.reportChanges (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:497)
+    at kut.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:21647)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at Nv.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at mbe.endUpdate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:407:13497)
+    at cN.finish (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:109927)
+    at Gi (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:109127)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:896:23096
+    at async Xwe.trigger (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:896:51157)
+2026-04-18 11:28:47.093 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:47.771 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:54.768 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:54.829 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:28:55.440 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:04.119 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:10.362 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:12.206 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:15.900 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:17.475 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:30.491 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:31.019 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:42.090 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:43.544 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:29:43.545 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 11:29:48.577 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:48.965 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:53.515 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:29:54.140 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:30:02.001 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:30:03.565 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:30:05.948 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:30:06.229 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:30:06.230 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:30:06.351 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:31:38.440 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:31:42.153 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:31:50.273 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:31:52.309 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:31:52.310 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 11:31:56.182 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:32:08.730 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:32:12.760 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:32:38.556 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:32:39.103 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:32:52.298 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:34:44.537 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_themed.html not found in AST tracker
+2026-04-18 11:54:50.729 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:54:50.730 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 11:55:11.825 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:55:11.826 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 11:56:05.812 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:56:05.813 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 11:56:06.415 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 11:56:06.417 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}

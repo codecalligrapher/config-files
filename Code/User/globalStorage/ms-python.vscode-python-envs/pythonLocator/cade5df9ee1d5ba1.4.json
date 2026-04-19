@@ -1,0 +1,21 @@
+{
+  "environment": {
+    "executable": "/home/aadi/projects/python-pipes/python",
+    "prefix": "/usr/local",
+    "version": "3.15.0.alpha.1",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/aadi/projects/python-pipes/python"
+    ]
+  },
+  "symlinks": [
+    [
+      "/home/aadi/projects/python-pipes/python",
+      {
+        "secs_since_epoch": 1761661955,
+        "nanos_since_epoch": 930968847
+      },
+      null
+    ]
+  ]
+}

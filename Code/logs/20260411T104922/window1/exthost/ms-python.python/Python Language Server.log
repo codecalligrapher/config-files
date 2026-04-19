@@ -1,0 +1,1578 @@
+2026-04-11 10:49:26.142 [info] (6380): Server root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-04-11 10:49:26.147 [info] (6380): Pylance language server 2026.2.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-04-11 10:49:26.148 [info] (6380): Starting service instance "f1-finishing-position" for workspace "/home/aadi/projects/f1-finishing-position"
+2026-04-11 10:49:26.227 [info] (6380): FG(f1-finishing-position): Setting environmentName for service "f1-finishing-position": "env (3.14.3)"
+2026-04-11 10:49:26.227 [info] (6380): FG(f1-finishing-position): Setting pythonPath for service "f1-finishing-position": "/home/aadi/projects/f1-finishing-position/env/bin/python"
+2026-04-11 10:49:26.227 [info] (6380): FG(f1-finishing-position): No include entries specified; assuming /home/aadi/projects/f1-finishing-position
+2026-04-11 10:49:26.228 [info] (6380): FG(f1-finishing-position): Auto-excluding **/node_modules
+2026-04-11 10:49:26.228 [info] (6380): FG(f1-finishing-position): Auto-excluding **/__pycache__
+2026-04-11 10:49:26.228 [info] (6380): FG(f1-finishing-position): Auto-excluding **/.*
+2026-04-11 10:49:26.656 [info] (6380): FG(f1-finishing-position): Assuming Python version 3.14.3.final.0
+2026-04-11 10:49:26.850 [info] (6380): [Editable Installs] Starting dynamic pth file resolution for Python: /home/aadi/projects/f1-finishing-position/env/bin/python
+2026-04-11 10:49:26.929 [info] (6380): [Editable Installs] No sandbox available for Python /home/aadi/projects/f1-finishing-position/env/bin/python. Dynamic pth file resolution requires Python 3.13 or later.
+2026-04-11 10:49:26.960 [info] (6380): FG(f1-finishing-position): Auto-excluding /home/aadi/projects/f1-finishing-position/env
+2026-04-11 10:49:26.965 [info] (6380): FG(f1-finishing-position): No source files found.
+2026-04-11 10:49:26.983 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:26.987 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:26.989 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:26.991 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:26.994 [info] (6380): PQ(f1-finishing-position): Priority queue background worker(2) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-04-11 10:49:26.995 [info] (6380): PQ(f1-finishing-position): Priority queue background worker(2) started
+2026-04-11 10:49:26.996 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:26.998 [info] (6380): Starting service instance "f1-finishing-position" for workspace "/home/aadi/projects/f1-finishing-position"
+2026-04-11 10:49:27.059 [info] (6380): FG(f1-finishing-position): Setting environmentName for service "f1-finishing-position": "env (3.14.3)"
+2026-04-11 10:49:27.059 [info] (6380): FG(f1-finishing-position): Setting pythonPath for service "f1-finishing-position": "/home/aadi/.local/bin/python"
+2026-04-11 10:49:27.059 [info] (6380): FG(f1-finishing-position): No include entries specified; assuming /home/aadi/projects/f1-finishing-position
+2026-04-11 10:49:27.059 [info] (6380): FG(f1-finishing-position): Auto-excluding **/node_modules
+2026-04-11 10:49:27.059 [info] (6380): FG(f1-finishing-position): Auto-excluding **/__pycache__
+2026-04-11 10:49:27.059 [info] (6380): FG(f1-finishing-position): Auto-excluding **/.*
+2026-04-11 10:49:27.070 [info] (6380): FG(f1-finishing-position): Assuming Python version 3.14.3.final.0
+2026-04-11 10:49:27.310 [info] (6380): PQ(f1-finishing-position): Priority queue background worker(4) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-04-11 10:49:27.311 [info] (6380): PQ(f1-finishing-position): Priority queue background worker(4) started
+2026-04-11 10:49:27.427 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexer background runner(5) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (index)
+2026-04-11 10:49:27.427 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing(5) started
+2026-04-11 10:49:27.463 [info] (6380): FG(f1-finishing-position): Auto-excluding /home/aadi/projects/f1-finishing-position/env
+2026-04-11 10:49:27.464 [info] (6380): FG(f1-finishing-position): No source files found.
+2026-04-11 10:49:27.610 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): scanned(5) 10 files over 1 exec env
+2026-04-11 10:49:27.668 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): indexed(5) 10 files over 1 exec env
+2026-04-11 10:49:27.668 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing finished(5).
+2026-04-11 10:49:36.314 [info] Client: The existing extension didn't exit within 10 seconds. New instance will start, but you might encounter issues.
+2026-04-11 10:49:36.314 [info] Client: Pylance client (2026.2.1) started with python extension (2026.4.0)
+2026-04-11 10:49:36.735 [info] (6380): Loading background bundle file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into file:///home/aadi/projects/f1-finishing-position...
+2026-04-11 10:49:36.735 [info] (6380): Loading background bundle file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into file:///home/aadi/projects/f1-finishing-position...
+2026-04-11 10:49:36.752 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:36.753 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:36.755 [info] (6380): Starting Mcp server id:44802 ...
+2026-04-11 10:49:44.229 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:44.229 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:44.231 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:44.231 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:44.283 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:44.283 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:49:47.843 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexer background runner(6) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (index)
+2026-04-11 10:49:47.843 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing(6) started
+2026-04-11 10:49:48.021 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): scanned(6) 187 files over 1 exec env
+2026-04-11 10:49:49.185 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): indexed(6) 187 files over 1 exec env
+2026-04-11 10:49:49.216 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing finished(6).
+2026-04-11 10:50:19.284 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.290 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.303 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.308 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.678 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.681 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.684 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.687 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.804 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.806 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.808 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:19.812 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.014 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.016 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.018 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.027 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.527 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.529 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.532 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.536 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.739 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.741 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.744 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:20.747 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 3489
+
+ Outputting literal text instead.
+2026-04-11 10:50:48.114 [info] (6380): Starting service instance "<default>" for workspace ""
+2026-04-11 10:50:48.117 [info] (6380): Loading background bundle file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into ...
+2026-04-11 10:50:48.149 [info] (6380): FG(<default>): Setting environmentName for service "<default>": "Python 3.14.3"
+2026-04-11 10:50:48.149 [info] (6380): FG(<default>): Setting pythonPath for service "<default>": "/home/aadi/.local/bin/python"
+2026-04-11 10:50:48.149 [info] (6380): FG(<default>): No include entries specified; assuming /<default workspace root>
+2026-04-11 10:50:48.149 [info] (6380): FG(<default>): Auto-excluding **/node_modules
+2026-04-11 10:50:48.149 [info] (6380): FG(<default>): Auto-excluding **/__pycache__
+2026-04-11 10:50:48.149 [info] (6380): FG(<default>): Auto-excluding **/.*
+2026-04-11 10:50:48.169 [info] (6380): FG(<default>): Assuming Python version 3.14.3.final.0
+2026-04-11 10:50:48.196 [info] (6380): [Editable Installs] Starting dynamic pth file resolution for Python: /home/aadi/.local/bin/python
+2026-04-11 10:50:48.202 [info] (6380): [Editable Installs] No sandbox available for Python /home/aadi/.local/bin/python. Dynamic pth file resolution requires Python 3.13 or later.
+2026-04-11 10:50:48.204 [error] (6380): FG(<default>): File or directory "/<default workspace root>" does not exist.
+2026-04-11 10:50:48.204 [info] (6380): FG(<default>): No source files found.
+2026-04-11 10:50:48.207 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:50:48.207 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:50:48.207 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:50:48.418 [info] (6380): PQ(<default>): Priority queue background worker(8) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-04-11 10:50:48.419 [info] (6380): PQ(<default>): Priority queue background worker(8) started
+2026-04-11 10:51:04.556 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:51:04.556 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:51:04.556 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:51:04.559 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:51:04.559 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:51:04.559 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:52:47.392 [info] (6380): FG(f1-finishing-position): No source files found.
+2026-04-11 10:52:52.587 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexer background runner(9) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (refresh)
+2026-04-11 10:52:52.587 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing(9) started
+2026-04-11 10:52:52.721 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): scanned(9) 0 files over 1 exec env
+2026-04-11 10:52:52.757 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing finished(9).
+2026-04-11 10:53:07.855 [info] (6380): Starting service instance "f1-finishing-position" for workspace "/home/aadi/projects/f1-finishing-position"
+2026-04-11 10:53:07.855 [info] (6380): Loading background bundle file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into file:///home/aadi/projects/f1-finishing-position...
+2026-04-11 10:53:07.970 [info] (6380): FG(f1-finishing-position): Setting environmentName for service "f1-finishing-position": "f1-finishing-position (3.14.3)"
+2026-04-11 10:53:07.970 [info] (6380): FG(f1-finishing-position): Setting pythonPath for service "f1-finishing-position": "/home/aadi/projects/f1-finishing-position/.venv/bin/python"
+2026-04-11 10:53:07.970 [info] (6380): FG(f1-finishing-position): No include entries specified; assuming /home/aadi/projects/f1-finishing-position
+2026-04-11 10:53:07.970 [info] (6380): FG(f1-finishing-position): Auto-excluding **/node_modules
+2026-04-11 10:53:07.970 [info] (6380): FG(f1-finishing-position): Auto-excluding **/__pycache__
+2026-04-11 10:53:07.970 [info] (6380): FG(f1-finishing-position): Auto-excluding **/.*
+2026-04-11 10:53:07.981 [info] (6380): FG(f1-finishing-position): Assuming Python version 3.14.3.final.0
+2026-04-11 10:53:08.002 [info] (6380): [Editable Installs] Starting dynamic pth file resolution for Python: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-11 10:53:08.009 [info] (6380): [Editable Installs] No sandbox available for Python /home/aadi/projects/f1-finishing-position/.venv/bin/python. Dynamic pth file resolution requires Python 3.13 or later.
+2026-04-11 10:53:08.050 [info] (6380): FG(f1-finishing-position): No source files found.
+2026-04-11 10:53:08.055 [info] (6380): FG(f1-finishing-position): Setting environmentName for service "f1-finishing-position": "f1-finishing-position (3.14.3)"
+2026-04-11 10:53:08.055 [info] (6380): FG(f1-finishing-position): Setting pythonPath for service "f1-finishing-position": "/home/aadi/projects/f1-finishing-position/.venv/bin/python"
+2026-04-11 10:53:08.055 [info] (6380): FG(f1-finishing-position): No include entries specified; assuming /home/aadi/projects/f1-finishing-position
+2026-04-11 10:53:08.055 [info] (6380): FG(f1-finishing-position): Auto-excluding **/node_modules
+2026-04-11 10:53:08.055 [info] (6380): FG(f1-finishing-position): Auto-excluding **/__pycache__
+2026-04-11 10:53:08.055 [info] (6380): FG(f1-finishing-position): Auto-excluding **/.*
+2026-04-11 10:53:08.068 [info] (6380): FG(f1-finishing-position): Assuming Python version 3.14.3.final.0
+2026-04-11 10:53:08.132 [info] (6380): FG(f1-finishing-position): No source files found.
+2026-04-11 10:53:08.136 [info] (6380): FG(f1-finishing-position): Setting environmentName for service "f1-finishing-position": "f1-finishing-position (3.14.3)"
+2026-04-11 10:53:08.136 [info] (6380): FG(f1-finishing-position): Setting pythonPath for service "f1-finishing-position": "/home/aadi/.local/bin/python"
+2026-04-11 10:53:08.136 [info] (6380): FG(f1-finishing-position): No include entries specified; assuming /home/aadi/projects/f1-finishing-position
+2026-04-11 10:53:08.136 [info] (6380): FG(f1-finishing-position): Auto-excluding **/node_modules
+2026-04-11 10:53:08.136 [info] (6380): FG(f1-finishing-position): Auto-excluding **/__pycache__
+2026-04-11 10:53:08.136 [info] (6380): FG(f1-finishing-position): Auto-excluding **/.*
+2026-04-11 10:53:08.151 [info] (6380): FG(f1-finishing-position): Assuming Python version 3.14.3.final.0
+2026-04-11 10:53:08.223 [info] (6380): FG(f1-finishing-position): No source files found.
+2026-04-11 10:53:08.224 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:53:08.225 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:53:08.253 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:53:08.253 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:53:08.253 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:53:08.255 [info] (6380): Settings have not changed. Skipping update.
+2026-04-11 10:53:08.386 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexer background runner(12) root directory: file:///home/aadi/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (index)
+2026-04-11 10:53:08.386 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing(12) started
+2026-04-11 10:53:08.507 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): scanned(12) 9 files over 1 exec env
+2026-04-11 10:53:08.614 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): indexed(12) 9 files over 1 exec env
+2026-04-11 10:53:08.686 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): scanned(12) 10 files over 1 exec env
+2026-04-11 10:53:08.774 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): indexed(12) 10 files over 1 exec env
+2026-04-11 10:53:08.775 [info] (6380): FG(f1-finishing-position): IDX(f1-finishing-position): Indexing finished(12).
+2026-04-11 11:10:21.678 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:10:21.762 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:10:21.845 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:10:21.867 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:10:57.734 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:10:57.738 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:31.705 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:31.712 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:39.511 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:39.512 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:40.479 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:40.482 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:40.716 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:40.719 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:40.955 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:40.958 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:41.494 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:41.497 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:41.932 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:41.935 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.086 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.090 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.293 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.296 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.503 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.506 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.907 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:42.910 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:43.409 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:43.412 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:43.571 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:43.574 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:11:44.045 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:12:10.466 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:12:10.469 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:13:33.576 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:13:33.582 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:13:43.985 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:13:43.990 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:13:44.113 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:13:44.118 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:21:51.020 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:21:51.023 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:21:51.229 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:21:51.233 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4105
+
+ Outputting literal text instead.
+2026-04-11 11:36:55.254 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 356
+
+ Outputting literal text instead.
+2026-04-11 11:36:59.445 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 356
+
+ Outputting literal text instead.
+2026-04-11 11:36:59.528 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 356
+
+ Outputting literal text instead.
+2026-04-11 11:36:59.618 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 356
+
+ Outputting literal text instead.
+2026-04-11 11:36:59.632 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 356
+
+ Outputting literal text instead.
+2026-04-11 11:39:09.778 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:09.960 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:09.974 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:10.759 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:10.764 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:10.766 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:10.789 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.240 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.242 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.264 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.267 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.463 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.467 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.499 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:11.503 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.241 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.241 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.241 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.241 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.257 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.257 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.258 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.258 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.259 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.259 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.259 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.259 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.270 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.467 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.469 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.493 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:39:13.495 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.442 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.442 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.442 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.442 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.442 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.442 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.473 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:46:57.475 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 11:57:08.639 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2787
+
+ Outputting literal text instead.
+2026-04-11 11:57:08.698 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.475 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.478 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.478 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.483 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.878 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.883 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.895 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:09.901 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.026 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.029 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.038 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.042 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.943 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.943 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.943 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.943 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.961 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.961 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.961 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:10.961 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:12.096 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:12.098 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:12.102 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:12.105 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:14.030 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:14.037 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:14.043 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:14.045 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2344
+
+ Outputting literal text instead.
+2026-04-11 11:57:27.524 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2562
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.090 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2562
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.092 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2562
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.099 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1977
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.103 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1977
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.316 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2562
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.319 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2562
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.330 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1977
+
+ Outputting literal text instead.
+2026-04-11 11:57:29.333 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1977
+
+ Outputting literal text instead.
+2026-04-11 11:57:53.809 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2562
+
+ Outputting literal text instead.
+2026-04-11 12:04:01.725 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 12:04:01.761 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 12:04:02.137 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 12:04:02.176 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 4072
+
+ Outputting literal text instead.
+2026-04-11 12:06:35.886 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:06:36.325 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:47:53.405 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 143
+
+ Outputting literal text instead.
+2026-04-11 12:47:54.670 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 143
+
+ Outputting literal text instead.
+2026-04-11 12:57:17.573 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2056
+
+ Outputting literal text instead.
+2026-04-11 12:59:11.744 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:11.885 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:12.900 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:12.902 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:12.914 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:12.916 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:13.342 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:13.345 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:13.354 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:13.356 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 12:59:27.743 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:27.770 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:27.771 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:28.192 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:28.194 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:28.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:28.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:28.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 12:59:28.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 173
+
+ Outputting literal text instead.
+2026-04-11 16:49:07.952 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 157
+
+ Outputting literal text instead.
+2026-04-11 16:49:08.031 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 157
+
+ Outputting literal text instead.
+2026-04-11 16:49:08.194 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:09.597 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:09.600 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:10.397 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:10.397 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:10.789 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:10.791 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:11.001 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:11.002 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:11.276 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 16:49:11.278 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 17:09:56.447 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:09:56.449 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:09:56.470 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:09:56.473 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.271 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.272 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.272 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.272 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.272 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.274 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.275 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.276 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.276 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.276 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:10:34.276 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:21:28.218 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:21:28.221 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:21:28.246 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:21:28.248 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.591 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.594 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.595 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.595 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.942 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.942 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.942 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:02.942 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.945 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.945 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.945 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.946 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.948 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.948 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.949 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.949 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.950 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.952 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.975 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:03.977 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:04.087 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:04.090 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:04.113 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:04.116 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.809 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.809 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.809 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.809 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.810 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.810 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.810 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.810 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.812 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.812 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.812 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.812 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.813 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.815 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.815 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.815 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.815 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.816 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.816 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.816 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.816 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.817 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.817 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.817 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.817 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.819 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.819 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.819 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.819 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.820 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.820 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.820 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:13.820 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:22.587 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:22.590 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:22.637 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:22:22.638 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 17:26:02.566 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 17:26:02.568 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 17:26:14.780 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 17:26:14.781 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 17:26:15.529 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 17:26:15.531 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 17:30:01.159 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1018
+
+ Outputting literal text instead.
+2026-04-11 17:30:01.192 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1018
+
+ Outputting literal text instead.
+2026-04-11 18:18:22.172 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:31.812 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:31.814 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:32.740 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:32.742 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:34.301 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:34.304 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.384 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.384 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.385 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.385 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.385 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.385 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.386 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:22:37.386 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 899
+
+ Outputting literal text instead.
+2026-04-11 18:38:25.279 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 18:38:25.281 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1046
+
+ Outputting literal text instead.
+2026-04-11 18:58:23.094 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 2036
+
+ Outputting literal text instead.
+2026-04-11 18:58:25.153 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:25.154 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:25.154 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.595 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.595 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.595 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.595 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.596 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.599 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.615 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.616 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.675 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.683 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.691 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:29.705 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.650 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.650 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.651 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.651 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.652 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.652 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.652 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.652 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.801 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.805 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.830 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.832 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.976 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.980 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:31.989 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:32.719 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:35.545 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:35.546 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:35.546 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.
+2026-04-11 18:58:35.546 [info] (6380): 
+*Warning*: Pylance failed to parse docstring at offset 1721
+
+ Outputting literal text instead.

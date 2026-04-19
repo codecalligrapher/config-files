@@ -1,0 +1,7 @@
+[window]
+padding = { x = 0, y = 0 } # Padding around the terminal content
+decorations = "none" # "full" (borders and title bar), "none", "buttonless"
+opacity = 0.9 # Background opacity (0.0 to 1.0)
+blur = true # Request compositor to blur content behind transparent windows
+title = "Alacritty Terminal" # Window title
+dynamic_title = true # Allow terminal applications to change Alacritty's window title

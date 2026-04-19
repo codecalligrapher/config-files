@@ -1,0 +1,7 @@
+2026-04-15 20:37:24.420 [info] Getting Manifest... ms-python.vscode-python-envs
+2026-04-15 20:37:24.862 [info] Installing extension: ms-python.vscode-python-envs {"productVersion":{"version":"1.110.0","date":"2026-03-04T01:20:28.863Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/aadi/.vscode/extensions/extensions.json","path":"/home/aadi/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-04-15 20:37:40.262 [info] Extension signature verification result for ms-python.vscode-python-envs: Success. Internal Code: 0. Executed: true. Duration: 909ms.
+2026-04-15 20:37:40.378 [info] Extracted extension to file:///home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.28.0-linux-x64: ms-python.vscode-python-envs
+2026-04-15 20:37:40.393 [info] Renamed to /home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.28.0-linux-x64
+2026-04-15 20:37:40.408 [info] Marked extension as removed ms-python.vscode-python-envs-1.26.0-linux-x64
+2026-04-15 20:37:40.417 [info] Extension installed successfully: ms-python.vscode-python-envs vscode-userdata:/home/aadi/.vscode/extensions/extensions.json

@@ -1,0 +1,14 @@
+{
+  "environment": {
+    "executable": "/home/aadi/projects/monitor-email/env/bin/python",
+    "prefix": "/home/aadi/projects/monitor-email/env",
+    "version": "3.13.9.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/aadi/projects/monitor-email/env/bin/python",
+      "/home/aadi/projects/monitor-email/env/bin/python3",
+      "/home/aadi/projects/monitor-email/env/bin/python3.13"
+    ]
+  },
+  "symlinks": []
+}

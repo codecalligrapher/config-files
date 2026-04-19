@@ -1,0 +1,47 @@
+2026-04-11 10:49:24.644 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-04-11 10:49:24.795 [info] [test-by-project] Activating project-based testing mode
+2026-04-11 10:49:24.795 [info] [test-by-project] Discovering projects for workspace: /home/aadi/projects/f1-finishing-position
+2026-04-11 10:49:24.795 [info] Native locator: Refresh started
+2026-04-11 10:49:24.795 [info] [test-by-project] Found 1 total Python projects from API
+2026-04-11 10:49:24.795 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-04-11 10:49:24.795 [info] [test-by-project] Creating adapter for: f1-finishing-position at file:///home/aadi/projects/f1-finishing-position
+2026-04-11 10:49:24.805 [info] Native locator: Refresh started
+2026-04-11 10:49:24.819 [info] > conda info --json
+2026-04-11 10:49:25.026 [info] > /usr/share/anaconda/bin/conda info --json
+2026-04-11 10:49:25.684 [info] > pyenv which python
+2026-04-11 10:49:25.684 [info] cwd: .
+2026-04-11 10:49:25.801 [info] [test-by-project] Registered 1 project(s) for /home/aadi/projects/f1-finishing-position
+2026-04-11 10:49:25.802 [info] [test-by-project] Activated 1 project(s) for /home/aadi/projects/f1-finishing-position
+2026-04-11 10:49:25.802 [info] [test-by-project] Subscribed to Python project changes
+2026-04-11 10:49:25.891 [info] Native locator: Refresh finished in 1095 ms
+2026-04-11 10:49:36.738 [info] Starting Pylance language server.
+2026-04-11 10:49:36.740 [info] Active interpreter [/home/aadi/projects/f1-finishing-position]:  /home/aadi/projects/f1-finishing-position/env/bin/python
+2026-04-11 10:49:44.158 [info] Native locator: Refresh started
+2026-04-11 10:49:44.158 [info] Native locator: Refresh started
+2026-04-11 10:49:44.194 [info] Active interpreter [/home/aadi/projects/f1-finishing-position]:  /home/aadi/.local/bin/python
+2026-04-11 10:49:44.194 [info] Active interpreter [global]:  /home/aadi/.local/bin/python
+2026-04-11 10:49:44.256 [info] Native locator: Refresh finished in 99 ms
+2026-04-11 10:49:47.544 [info] Active interpreter [/home/aadi/projects/f1-finishing-position/notebooks/3-create-features.ipynb]:  /home/aadi/projects/f1-finishing-position/env/bin/python
+2026-04-11 10:49:47.570 [info] > . ./env/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 10:49:47.570 [info] shell: bash
+2026-04-11 10:49:47.578 [info] > . ./env/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 10:49:47.578 [info] shell: bash
+2026-04-11 10:51:04.467 [info] Native locator: Refresh started
+2026-04-11 10:51:04.534 [info] Native locator: Refresh finished in 67 ms
+2026-04-11 10:53:05.038 [info] Native locator: Refresh started
+2026-04-11 10:53:05.114 [info] Native locator: Refresh finished in 76 ms
+2026-04-11 10:53:07.843 [info] Active interpreter [/home/aadi/projects/f1-finishing-position/notebooks/3-create-features.ipynb]:  /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-11 10:53:07.849 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 10:53:07.849 [info] shell: bash
+2026-04-11 10:53:07.863 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 10:53:07.863 [info] shell: bash
+2026-04-11 10:53:07.910 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 10:53:07.910 [info] shell: bash
+2026-04-11 12:03:58.224 [info] Active interpreter [/home/aadi/projects/f1-finishing-position/notebooks/4.1-influence_win.ipynb]:  /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-11 12:03:58.251 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 12:03:58.251 [info] shell: bash
+2026-04-11 12:03:58.264 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 12:03:58.264 [info] shell: bash
+2026-04-11 12:03:58.276 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python_files/printEnvVariables.py
+2026-04-11 12:03:58.276 [info] shell: bash
+2026-04-11 12:11:53.225 [info] Active interpreter [/home/aadi/projects/f1-finishing-position/notebooks/4.1-influence_win_linear.ipynb]:  /home/aadi/projects/f1-finishing-position/.venv/bin/python

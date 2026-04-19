@@ -1,0 +1,21 @@
+{
+  "environment": {
+    "executable": "/home/aadi/.local/bin/python3",
+    "prefix": "/home/aadi/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu",
+    "version": "3.14.3.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/aadi/.local/bin/python3"
+    ]
+  },
+  "symlinks": [
+    [
+      "/home/aadi/.local/bin/python3",
+      {
+        "secs_since_epoch": 1775392114,
+        "nanos_since_epoch": 15146015
+      },
+      null
+    ]
+  ]
+}

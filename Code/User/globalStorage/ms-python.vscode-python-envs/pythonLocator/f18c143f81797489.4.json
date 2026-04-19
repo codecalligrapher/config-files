@@ -1,0 +1,39 @@
+{
+  "environment": {
+    "executable": "/home/aadi/projects/agents/.venv/bin/python",
+    "prefix": "/home/aadi/projects/agents/.venv",
+    "version": "3.14.3.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/aadi/projects/agents/.venv/bin/python",
+      "/home/aadi/projects/agents/.venv/bin/python3",
+      "/home/aadi/projects/agents/.venv/bin/python3.14"
+    ]
+  },
+  "symlinks": [
+    [
+      "/home/aadi/projects/agents/.venv/bin/python",
+      {
+        "secs_since_epoch": 1775392114,
+        "nanos_since_epoch": 15146015
+      },
+      null
+    ],
+    [
+      "/home/aadi/projects/agents/.venv/bin/python3",
+      {
+        "secs_since_epoch": 1775392114,
+        "nanos_since_epoch": 15146015
+      },
+      null
+    ],
+    [
+      "/home/aadi/projects/agents/.venv/bin/python3.14",
+      {
+        "secs_since_epoch": 1775392114,
+        "nanos_since_epoch": 15146015
+      },
+      null
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+Visual Studio Code (1.110.0, undefined, desktop)
+Jupyter Extension Version: 2025.9.1.
+Python Extension Version: 2026.4.0.
+Python Environment Extension Version: 1.26.0.
+Pylance Extension Version: 2026.2.1.
+Platform: linux (x64).
+Home = /home/aadi
+Temp Storage folder ~/.config/Code/User/globalStorage/ms-toolsai.jupyter/version-2025.9.1
+Workspace folder ~/projects/f1-finishing-position
+07:17:09.630 [info] Starting Kernel (Python Path: ~/projects/f1-finishing-position/.venv/bin/python, Venv, 3.14.3) for '~/projects/f1-finishing-position/notebooks/4.1-influence_win_linear.ipynb' (disableUI=true)
+07:17:09.723 [info] Process Execution: ~/projects/f1-finishing-position/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+07:17:09.726 [info] Process Execution: ~/projects/f1-finishing-position/.venv/bin/python -m ipykernel_launcher --f=/run/user/1000/jupyter/runtime/kernel-v371eef53d25939b7e5c9174d52a394a6e05372c06.json
+    > cwd: ~/projects/f1-finishing-position/notebooks
+07:17:09.733 [info] Process Execution: ~/projects/f1-finishing-position/.venv/bin/python -m pip list
+07:17:09.757 [info] Process Execution: ~/projects/f1-finishing-position/.venv/bin/python -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+07:17:10.225 [info] Kernel successfully started
+07:17:10.229 [info] Process Execution: ~/projects/f1-finishing-position/.venv/bin/python ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/pythonFiles/printJupyterDataDir.py
+07:17:14.621 [info] Dispose Kernel '~/projects/f1-finishing-position/notebooks/4.1-influence_win_linear.ipynb' associated with '~/projects/f1-finishing-position/notebooks/4.1-influence_win_linear.ipynb'
+07:17:14.635 [warn] Failed to kill children for 7621 [Error: No matching pid found
+	at ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:30:22895
+	at ~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:30:21416
+	at ChildProcess.<anonymous> (~/.vscode/extensions/ms-toolsai.jupyter-2025.9.1-linux-x64/dist/extension.node.js:30:20986)
+	at ChildProcess.emit (node:events:519:28)
+	at maybeClose (node:internal/child_process:1101:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:519:28)
+	at Pipe.<anonymous> (node:net:346:12)]

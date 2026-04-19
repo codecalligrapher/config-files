@@ -1,0 +1,219 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "c44208c7a94e53fd49a3dd1863bedd592c61d3a3d6f4e16d7f33bfea8409e020",
+    "telemetry.devDeviceId": "64aa216c-e13c-4e35-883b-83160ea13b45",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/aadi/projects"
+            },
+            {
+                "folderUri": "file:///home/aadi/projects/job-scanner"
+            },
+            {
+                "folderUri": "file:///home/aadi/.config"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1775698614493"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/aadi/projects/blog": "__default__profile__",
+            "file:///home/aadi/projects/cpythonz": "__default__profile__",
+            "file:///home/aadi/projects/cpython": "__default__profile__",
+            "file:///home/aadi/projects/python-pipes": "__default__profile__",
+            "file:///home/aadi/.config/alacritty": "__default__profile__",
+            "file:///home/aadi/.config/kitty": "__default__profile__",
+            "file:///run/media/aadi/f21f4ded-b28d-4391-80a3-25e4f7180eb9/projects/workflows": "__default__profile__",
+            "file:///run/media/aadi/f21f4ded-b28d-4391-80a3-25e4f7180eb9/projects/python-docker": "__default__profile__",
+            "file:///run/media/aadi/f21f4ded-b28d-4391-80a3-25e4f7180eb9/projects/mlapi": "__default__profile__",
+            "file:///home/aadi/projects/monitor-email": "__default__profile__",
+            "file:///home/aadi/.config/nvim": "__default__profile__",
+            "file:///home/aadi/projects/personal-coding-assistant": "__default__profile__",
+            "file:///home/aadi/projects": "__default__profile__",
+            "file:///home/aadi/projects/job-scanner": "__default__profile__",
+            "file:///home/aadi/projects/bots": "__default__profile__",
+            "file:///home/aadi/projects/agents": "__default__profile__",
+            "file:///home/aadi/.continue": "__default__profile__",
+            "file:///": "__default__profile__",
+            "file:///home/aadi/projects/automating-mlops": "__default__profile__",
+            "file:///home/aadi/projects/f1-finishing-position": "__default__profile__",
+            "file:///home/aadi/.config": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1775698614493": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#282c34",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#282c34",
+            "editorBackground": "#282c34",
+            "titleBarBackground": "#21252b",
+            "activityBarBackground": "#21252b",
+            "sideBarBackground": "#21252b",
+            "statusBarBackground": "#21252b",
+            "statusBarNoFolderBackground": "#21252b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 383,
+            "auxiliaryBarWidth": 170,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 383,
+            "auxiliaryBarWidth": 170,
+            "workspaces": {
+                "199891817039ce5be25c7f00e85add32": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "806add6795d28f07281eab4335168457": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "17abf1cf71e00b0bb6e5bb138f557eba": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "d7061cec9713ffd9b282ae4572f08d3e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "4159e5d568d3a3b0b1dc483065cfc36e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "1732288eeb31e389936467da18575e70": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "52a5f2f1931340fc3cf15abb45221c7a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "34999c172253dbc1d8b3503c39bdb5ed": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "ea0a7827a6255c9b10a431827b0cb413": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "a8cd23d46c76112f1bad8949696dc3e4": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "c80cb2a855bfc44514b9086c5cfd5c6e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "607eaa8e0a285cd8d7200c4917104c61": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "0b3b423ac046f7c9d47d6c640259a0fc": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "d18da2845eeeb9acf18fb0b17e0faef0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "2f3f5b9002896e07b1e6c198ca392d7e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "fe373faa6a2c48cd58b2a0d08f1fa97f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "0217b792b17ac4ae32529c0823da4855": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "624293f5ff2879919a9cab3ac95cfdd8": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "bd6e76a6bd9a0d4236aaed612f7cae46": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "782f9d05eb16fa6928ee97a4a49fcadf": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "a457f0e3d162d8f8aadf2d0e621623e7": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "286e62fe37c3e3f9cf68f1d8282b9733": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "caa87d2aed1f65b202a2ca34c69850a6": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "8db7329ec9def50abc905bc9003c9227": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/aadi/.config",
+            "backupPath": "/home/aadi/.config/Code/Backups/ff4d96bbe50bf1e1115b73cee14e4955",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 400,
+                "height": 1904
+            }
+        },
+        "openedWindows": [
+            {
+                "folder": "file:///home/aadi/.config",
+                "backupPath": "/home/aadi/.config/Code/Backups/ff4d96bbe50bf1e1115b73cee14e4955",
+                "uiState": {
+                    "mode": 0,
+                    "x": 0,
+                    "y": 0,
+                    "width": 400,
+                    "height": 1904
+                }
+            },
+            {
+                "backupPath": "/home/aadi/.config/Code/Backups/1775698614493",
+                "uiState": {
+                    "mode": 1,
+                    "x": 0,
+                    "y": 0,
+                    "width": 1200,
+                    "height": 800
+                }
+            }
+        ]
+    }
+}

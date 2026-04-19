@@ -1,0 +1,21 @@
+2026-04-18 11:57:49.162 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.178 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.182 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.254 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.262 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.342 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.378 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.404 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.443 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.486 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.523 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.763 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:49.763 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:51.448 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:51.481 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:57:52.099 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:58:19.746 [info] Getting Manifest... github.copilot-chat
+2026-04-18 11:58:20.214 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.116.0","date":"2026-04-15T00:45:56.062Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/aadi/.vscode/extensions/extensions.json","path":"/home/aadi/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-04-18 11:58:20.256 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.
+2026-04-18 11:58:20.256 [error] Error while installing the extension github.copilot-chat Cannot read the extension from /home/aadi/.vscode/extensions/github.copilot-chat-0.44.1 vscode-userdata:/home/aadi/.vscode/extensions/extensions.json
+2026-04-18 11:58:20.272 [error] [/home/aadi/.vscode/extensions/github.copilot-chat-0.44.1]: Extension is not compatible with Code 1.110.0. Extension requires: ^1.116.0.

@@ -1,0 +1,12 @@
+{
+  "environment": {
+    "executable": "/home/aadi/projects/cpythonz/python",
+    "prefix": "/usr/local",
+    "version": "3.14.0.alpha.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/aadi/projects/cpythonz/python"
+    ]
+  },
+  "symlinks": []
+}

@@ -1,0 +1,163 @@
+{
+  "personal_info": {
+    "name": "Aadidev Sooknanan",
+    "title": "Data Scientist",
+    "location": {
+      "city": "Arima",
+      "country": "Trinidad and Tobago"
+    },
+    "contact": {
+      "email": "aadidevsooknanan@protonmail.com"
+    },
+    "target_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Developer Advocate",
+      "Technical Educator",
+      "AI Infrastructure Engineer",
+      "Data Scientist",
+      "Data Engineer",
+      "MLOps Engineer"
+    ],
+    "preferences": {
+      "remote": true,
+      "hybrid": true,
+      "minimum_salary_usd": 100000,
+      "relocation": true
+    }
+  },
+  "summary": "Data Scientist with experience spanning financial risk modeling, ML deployment, and research in climate science and computer vision. MSc in Data Science with a published thesis in Springer Big Data. Proficient in end-to-end ML pipelines from feature engineering on distributed systems to production deployment.",
+  "experience": [
+    {
+      "period": "Dec 2021 - Present",
+      "role": "Data Scientist",
+      "organization": "CIBC Caribbean International Bank",
+      "highlights": [
+        "Developed predictive models and risk assessment frameworks achieving measurable reduction in loan default exposure through statistical modeling and ML.",
+        "Engineered feature extraction pipelines using Apache Spark on Databricks for real-time risk analytics and model scoring.",
+        "Built A/B testing frameworks and model performance monitoring systems evaluating accuracy under varying conditions."
+      ]
+    },
+    {
+      "period": "Dec 2020 - Nov 2021",
+      "role": "Machine Learning Developer (Associate Professional)",
+      "organization": "University of the West Indies",
+      "highlights": [
+        "Developed and deployed an AI chatbot reducing redundant email requests to administrative staff.",
+        "Collaborated with non-technical stakeholders to define business problems.",
+        "Spearheaded research of statistical deep learning models for object tracking using computer vision in Python."
+      ]
+    },
+    {
+      "period": "Jul 2020 - Nov 2020",
+      "role": "Database Design/Analytics Intern",
+      "organization": "Ministry of the Attorney General",
+      "location": "Port of Spain, TT",
+      "highlights": [
+        "Developed analytics solutions and visualization dashboards supporting evidence-based policy decisions through SQL workflows.",
+        "Supported the business case for analytic dashboards subsequently deployed using SQL and JavaScript on Oracle Apex.",
+        "Presented key findings to senior management."
+      ]
+    },
+    {
+      "period": "Jul 2019 - Mar 2020",
+      "role": "Business Process Analyst Intern",
+      "organization": "Caribbean Airlines",
+      "location": "Golden Grove Rd, TT",
+      "highlights": [
+        "Performed technical risk assessment and requirements elicitation for multiple projects.",
+        "Led development and active deployment of a paperless case-management system with signature verification.",
+        "Conducted training for Customer Service Representatives on database-driven dashboards and forms."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "period": "2019 - 2022",
+      "institution": "University of The West Indies, St Augustine",
+      "degree": "MSc in Data Science",
+      "notes": "Thesis in climate science/machine learning published in Springer Big Data."
+    },
+    {
+      "period": "2016 - 2019",
+      "institution": "University of The West Indies, St Augustine",
+      "degree": "BSc in Electrical and Computer Engineering (Hons.)"
+    }
+  ],
+  "projects": [
+    {
+      "period": "Dec 2021 - Jul 2022",
+      "name": "Oceanic Carbon Regression using Satellite Imagery",
+      "description": "Statistical regression models for environmental risk assessment using satellite data, with custom metrics for oceanographic carbon estimation."
+    },
+    {
+      "period": "Jan 2021 - Aug 2021",
+      "name": "Dialogflow Chatbot",
+      "description": "Fully automated chatbot deployed on Google Cloud Platform for the Department of Electrical and Computer Engineering."
+    },
+    {
+      "period": "Jan 2021 - May 2021",
+      "name": "Crop Modelling and Prediction",
+      "description": "Predictive models for agricultural yield forecasting using Random Forest, integrating climate and geospatial data for risk-informed planning."
+    },
+    {
+      "period": "Nov 2019 - May 2020",
+      "name": "AR Baggage Measurement",
+      "description": "Proposed and developed a computer vision Android application to reduce airline check-in time via augmented reality baggage measurement. Won Most Innovative Final Year Project 2020, Department of Electrical and Computer Engineering."
+    }
+  ],
+  "technical_skills": {
+    "skills": [
+      "Machine Learning",
+      "Data Science",
+      "Statistics",
+      "Python",
+      "SQL",
+      "NumPy",
+      "Pandas",
+      "Scikit-learn",
+      "Scala",
+      "Azure",
+      "Databricks",
+      "TensorFlow",
+      "Matplotlib",
+      "Apache Spark",
+      "Docker",
+      "ETL pipelines",
+      "Distributed computing"
+    ],
+    "competencies": [
+      "Statistical Modeling and Risk Analytics",
+      "Machine Learning and Deep Learning",
+      "Big Data and Cloud Engineering",
+      "A/B Testing and Model Validation",
+      "Data Visualization and Dashboarding",
+      "Natural Language Processing"
+    ]
+  },
+  "certifications": [
+    {
+      "year": 2025,
+      "credential": "Databricks Machine Learning Professional"
+    },
+    {
+      "year": 2024,
+      "credential": "Databricks Data Engineering Associate"
+    },
+    {
+      "year": 2024,
+      "credential": "Azure AZ-104"
+    }
+  ],
+  "languages": [
+    "English"
+  ],
+  "attributes": [
+    "self-motivated",
+    "detail-oriented",
+    "result-driver",
+    "analytical",
+    "research-oriented",
+    "stakeholder-facing"
+  ]
+}

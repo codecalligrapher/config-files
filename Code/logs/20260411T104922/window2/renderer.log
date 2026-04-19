@@ -1,0 +1,27 @@
+2026-04-11 10:49:22.815 [info] Started local extension host with pid 5783.
+2026-04-11 10:49:22.863 [info] [Continue.continue]: Command `continue.focusContinueInput` already registered by Continue - open-source AI code agent (Continue.continue)
+2026-04-11 10:49:22.882 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-11 10:49:23.415 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-11 10:49:23.485 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-11 10:49:23.522 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-11 10:49:23.747 [error] [Extension Host] (node:5783) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-04-11 10:49:23.747 [error] [Extension Host] (node:5783) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-04-11 10:49:25.492 [info] [perf] Render performance baseline is 15ms
+2026-04-11 10:49:25.860 [warning] Authentication provider continue was not declared in the Extension Manifest.
+2026-04-11 10:49:25.972 [error] [Extension Host] Failed to register Continue config.yaml schema, most likely, YAML extension is not installed CodeExpectedError: Unable to write to User Settings because yaml.schemas is not a registered configuration.
+    at NUe.toConfigurationEditingError (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:7060)
+    at NUe.validate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:9830)
+    at NUe.doWriteConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3453)
+    at Object.factory (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3309)
+    at $m.consume (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:77057)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76876
+    at new Promise (<anonymous>)
+    at $m.queue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76800)
+    at NUe.writeConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3278)
+    at v3t.writeConfigurationValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:59980)
+    at async Promise.all (index 0)
+    at async Object.a [as settled] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:84177)
+    at async v3t.updateValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:43072)
+2026-04-11 19:09:59.422 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-11 19:10:01.301 [error] An unknown error occurred. Please consult the log for more details.

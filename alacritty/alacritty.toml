@@ -2,7 +2,7 @@
 shell = "/bin/zsh"
 
 [window]
-padding = { x = 3, y = 3}
+padding = { x = 3, y = 3 }
 decorations = "None"
 opacity = 0.95
 blur = true
@@ -12,9 +12,9 @@ dynamic_title = true
 multiplier = 5
 
 [font]
-normal = { family = "Source Code Pro", style = "Regular"}
-bold = { family = "Source Code Pro", style = "Bold"}
-italic = { family = "Source Code Pro", style = "Italic"}
+normal = { family = "Source Code Pro", style = "Regular" }
+bold = { family = "Source Code Pro", style = "Bold" }
+italic = { family = "Source Code Pro", style = "Italic" }
 
 [colors]
 draw_bold_text_with_bright_colors = true

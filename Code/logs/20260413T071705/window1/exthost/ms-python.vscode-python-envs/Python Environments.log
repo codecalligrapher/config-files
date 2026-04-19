@@ -1,0 +1,98 @@
+2026-04-13 07:17:08.306 [info] Python-envs extension version: 1.26.0
+2026-04-13 07:17:08.306 [info] 
+=== Python Envs Configuration Levels ===
+2026-04-13 07:17:08.306 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-04-13 07:17:08.306 [info] [pet] Starting Python Locator /home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.26.0-linux-x64/python-env-tools/bin/pet server
+2026-04-13 07:17:08.323 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/aadi/projects/f1-finishing-position"],"environmentDirectories":["/home/aadi/projects/f1-finishing-position/**/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/aadi/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-04-13 07:17:09.284 [info] Discovered env: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.464 [info] Discovered env: /usr/bin/python
+2026-04-13 07:17:09.468 [info] Discovered env: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.475 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.487 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.532 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":62,"breakdown":{"GlobalVirtualEnvs":8,"Locators":54,"Path":62,"Workspaces":4},"locators":{"Conda":45,"Homebrew":0,"LinuxGlobal":52,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-04-13 07:17:09.536 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.550 [info] Discovered env: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.552 [info] Discovered env: /usr/bin/python
+2026-04-13 07:17:09.553 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.554 [info] Found venv environment: f1-finishing-position (3.14.3)
+2026-04-13 07:17:09.576 [info] Python API: Changed environment from undefined to f1-finishing-position (3.14.3) for: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.576 [info] Internal: Changed environment from undefined to f1-finishing-position (3.14.3) for: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.592 [info] Discovered env: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.601 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.632 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":40,"breakdown":{"GlobalVirtualEnvs":1,"Locators":28,"Path":40,"Workspaces":1},"locators":{"Conda":24,"Homebrew":0,"LinuxGlobal":27,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-04-13 07:17:09.635 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.637 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.648 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.652 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.657 [info] Discovered env: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.668 [info] Discovered env: /usr/bin/python
+2026-04-13 07:17:09.673 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.673 [info] Discovered env: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.673 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.675 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.678 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.679 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":43,"breakdown":{"GlobalVirtualEnvs":2,"Locators":29,"Path":43,"Workspaces":1},"locators":{"Conda":28,"Homebrew":0,"LinuxGlobal":28,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-04-13 07:17:09.680 [info] Found venv environment: f1-finishing-position (3.14.3)
+2026-04-13 07:17:09.683 [info] Discovered env: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.717 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.733 [info] Discovered env: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.733 [info] Discovered env: /usr/bin/python
+2026-04-13 07:17:09.733 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.736 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.736 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.741 [info] Conda not found, turning off conda features. [Error: Conda not found
+	at F (/home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.26.0-linux-x64/dist/extension.js:2:594057)
+	at async L (/home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.26.0-linux-x64/dist/extension.js:2:594182)
+	at async t.registerCondaFeatures (/home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.26.0-linux-x64/dist/extension.js:2:614079)
+	at async t.safeRegister (/home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.26.0-linux-x64/dist/extension.js:2:282143)
+	at async Promise.all (index 1)
+	at async Immediate.<anonymous> (/home/aadi/.vscode/extensions/ms-python.vscode-python-envs-1.26.0-linux-x64/dist/extension.js:2:741228)]
+2026-04-13 07:17:09.751 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":49,"breakdown":{"GlobalVirtualEnvs":3,"Locators":43,"Path":49,"Workspaces":3},"locators":{"Conda":39,"Homebrew":0,"LinuxGlobal":41,"PipEnv":1,"Pixi":0,"Poetry":0,"PyEnv":1,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-04-13 07:17:09.757 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.758 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.761 [info] Discovered env: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.789 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:09.791 [info] Discovered env: /usr/bin/python
+2026-04-13 07:17:09.794 [info] Discovered env: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.805 [info] Pipenv not found
+2026-04-13 07:17:09.805 [info] Pipenv not found, turning off pipenv features. If you have pipenv installed in a non-standard location, set the "python.pipenvPath" setting.
+2026-04-13 07:17:09.808 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":48,"breakdown":{"GlobalVirtualEnvs":0,"Locators":38,"Path":48,"Workspaces":6},"locators":{"Conda":33,"Homebrew":0,"LinuxGlobal":33,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-04-13 07:17:09.811 [info] Discovered env: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.853 [info] Discovered env: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.858 [info] Discovered env: /usr/bin/python
+2026-04-13 07:17:09.874 [info] Poetry not found, turning off poetry features.
+2026-04-13 07:17:09.875 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":61,"breakdown":{"GlobalVirtualEnvs":4,"Locators":47,"Path":60,"Workspaces":11},"locators":{"Conda":40,"Homebrew":0,"LinuxGlobal":46,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-04-13 07:17:09.876 [info] Discovered env: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:09.953 [info] Python API: Changed environment from f1-finishing-position (3.14.3) to f1-finishing-position (3.14.3) for: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.953 [info] Internal: Changed environment from f1-finishing-position (3.14.3) to f1-finishing-position (3.14.3) for: /home/aadi/projects/f1-finishing-position
+2026-04-13 07:17:09.953 [info] Discovered env: /usr/bin/python
+2026-04-13 07:17:09.960 [info] Discovered env: /home/aadi/.local/bin/python
+2026-04-13 07:17:09.963 [info] Pyenv not found, turning off pyenv features.
+2026-04-13 07:17:09.965 [info] [interpreterSelection] Applying initial environment selection for 1 workspace folder(s)
+2026-04-13 07:17:09.971 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":81,"breakdown":{"GlobalVirtualEnvs":0,"Locators":69,"Path":81,"Workspaces":4},"locators":{"Conda":68,"Homebrew":0,"LinuxGlobal":53,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-04-13 07:17:09.988 [info] [interpreterSelection] f1-finishing-position: f1-finishing-position (3.14.3) (source: autoDiscovery)
+2026-04-13 07:17:10.007 [info] [interpreterSelection] global: Python 3.14.3 (source: autoDiscovery)
+2026-04-13 07:17:10.014 [info] Python API: Changed environment from undefined to Python 3.14.3 for: global
+2026-04-13 07:17:10.014 [info] Internal: Changed environment from undefined to Python 3.14.3 for: global
+2026-04-13 07:17:10.097 [info] Terminal is activated: /home/aadi/projects/f1-finishing-position/.venv/bin/python
+2026-04-13 07:17:10.099 [info] Environment discovery complete: 3 environments found (Global: 2, venv: 1)
+2026-04-13 07:17:10.194 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:10.217 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:10.926 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:11.007 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:11.040 [info] Resolved Python Environment /home/aadi/.local/bin/python
+2026-04-13 07:17:11.062 [info] Resolved Python Environment /home/aadi/.local/bin/python

@@ -1,0 +1,58 @@
+2026-04-18 08:14:36.961 [info] Started local extension host with pid 4673.
+2026-04-18 08:14:37.184 [info] [Continue.continue]: Command `continue.focusContinueInput` already registered by Continue - open-source AI code agent (Continue.continue)
+2026-04-18 08:14:37.198 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-18 08:14:37.774 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-18 08:14:37.807 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-18 08:14:37.971 [error] [Extension Host] (node:4673) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-04-18 08:14:37.971 [error] [Extension Host] (node:4673) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-04-18 08:14:39.318 [warning] Authentication provider continue was not declared in the Extension Manifest.
+2026-04-18 08:14:39.320 [error] [Extension Host] Failed to register Continue config.yaml schema, most likely, YAML extension is not installed CodeExpectedError: Unable to write to User Settings because yaml.schemas is not a registered configuration.
+    at NUe.toConfigurationEditingError (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:7060)
+    at NUe.validate (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:9830)
+    at NUe.doWriteConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3453)
+    at Object.factory (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3309)
+    at $m.consume (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:77057)
+    at vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76876
+    at new Promise (<anonymous>)
+    at $m.queue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:76800)
+    at NUe.writeConfiguration (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:3278)
+    at v3t.writeConfigurationValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:59980)
+    at async Promise.all (index 0)
+    at async Object.a [as settled] (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:84177)
+    at async v3t.updateValue (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4844:43072)
+2026-04-18 08:14:42.717 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-04-18 08:14:43.310 [info] [perf] Render performance baseline is 11ms
+2026-04-18 08:14:44.121 [info] Auto updating outdated extensions. ms-vscode-remote.remote-containers
+2026-04-18 08:15:06.765 [info] Auto updating outdated extensions. github.copilot-chat
+2026-04-18 08:15:10.983 [error] Cannot read the extension from /home/aadi/.vscode/extensions/github.copilot-chat-0.44.1: ScanningExtension: Cannot read the extension from /home/aadi/.vscode/extensions/github.copilot-chat-0.44.1
+    at fc.scanLocalExtension (file:///usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:450:90022)
+    at async mc.doRun (file:///usr/share/code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:450:95980)
+2026-04-18 08:18:27.469 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:27.509 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:27.509 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:32.714 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:32.777 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:32.777 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:32.830 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:32.830 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:33.175 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:33.176 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:33.896 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 08:18:33.897 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 08:18:34.843 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 08:18:34.844 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 08:18:37.758 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:37.845 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:37.846 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:37.914 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:37.914 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:37.942 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:37.943 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:38.177 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:38.177 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:38.356 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:38.467 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker
+2026-04-18 08:18:40.874 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_fetch","url":"http://127.0.0.1:11434/api/generate","method":"POST","model":"devstral:latest","provider":"ollama"}
+2026-04-18 08:18:40.875 [error] [Extension Host] [@continuedev] [31merror[39m: The operation was aborted. {"context":"llm_stream_complete","model":"devstral:latest","provider":"ollama","useOpenAIAdapter":false,"streamEnabled":true}
+2026-04-18 08:18:52.902 [error] [Extension Host] Document /home/aadi/Downloads/leaderboards_with_deltas.html not found in AST tracker

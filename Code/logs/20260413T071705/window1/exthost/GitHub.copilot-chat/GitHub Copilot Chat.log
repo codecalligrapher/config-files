@@ -1,0 +1,29 @@
+2026-04-13 07:17:07.515 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-13 07:17:07.712 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-13 07:17:07.712 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-13 07:17:07.712 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-13 07:17:09.008 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-04-13 07:17:09.466 [info] [CopilotCLI] Cleaned up 2 stale lock file(s).
+2026-04-13 07:17:09.474 [info] [CopilotCLI] MCP server started. Lock file: /home/aadi/.copilot/ide/08beaafa-b5c9-419d-b8f2-e5147bfb8070.lock
+2026-04-13 07:17:09.474 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-KB2e7d/mcp.sock#%2Fmcp
+2026-04-13 07:17:09.488 [info] Logged in as codecalligrapher
+2026-04-13 07:17:09.490 [info] Using the Electron fetcher.
+2026-04-13 07:17:09.936 [info] Got Copilot token for codecalligrapher
+2026-04-13 07:17:09.936 [info] Copilot Chat: 0.38.2, VS Code: 1.110.0
+2026-04-13 07:17:09.948 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-13 07:17:09.950 [info] activationBlocker from 'languageModelAccess' took for 957ms
+2026-04-13 07:17:10.061 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-13 07:17:10.061 [info] copilot token sku: free_limited_copilot
+2026-04-13 07:17:10.061 [info] ConversationFeature: Activating contributions
+2026-04-13 07:17:10.061 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-13 07:17:10.070 [info] Registering default platform agent...
+2026-04-13 07:17:10.071 [info] [ChatDebugLogProvider] Registering chat debug log provider
+2026-04-13 07:17:10.071 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-13 07:17:10.071 [info] [code-referencing] Public code references are enabled.
+2026-04-13 07:17:10.072 [info] activationBlocker from 'conversationFeature' took for 1081ms
+2026-04-13 07:17:10.090 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-13 07:17:10.092 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-13 07:17:10.135 [info] Fetched model metadata in 1136ms 2fa3946b-2953-419e-aa49-5ac89582d2d6
+2026-04-13 07:17:10.186 [info] Latest entry: ccreq:latest.copilotmd
+2026-04-13 07:17:10.187 [info] ccreq:3950b5b9.copilotmd | markdown
+2026-04-13 07:17:10.920 [info] BYOK: Copilot Chat known models list fetched successfully.
